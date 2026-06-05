@@ -1,0 +1,239 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - generic [ref=e4]:
+      - link "Sify Blog" [ref=e5] [cursor=pointer]:
+        - /url: /
+        - generic [ref=e6]: Sify Blog
+      - navigation "主导航" [ref=e7]:
+        - link "首页" [ref=e8] [cursor=pointer]:
+          - /url: /
+        - link "周刊" [ref=e9] [cursor=pointer]:
+          - /url: /weekly
+        - generic [ref=e11] [cursor=pointer]:
+          - text: 文章
+          - img [ref=e12]
+        - link "友链" [ref=e14] [cursor=pointer]:
+          - /url: /friends
+        - link "关于" [ref=e15] [cursor=pointer]:
+          - /url: /about
+      - generic [ref=e16]:
+        - button "搜索" [ref=e17]:
+          - img [ref=e18]
+        - button "切换主题" [ref=e20]:
+          - img [ref=e21]
+  - main [ref=e23]:
+    - generic [ref=e25]:
+      - complementary [ref=e26]:
+        - complementary [ref=e28]:
+          - generic [ref=e29]:
+            - img "santisify" [ref=e30]
+            - heading "santisify" [level=2] [ref=e31]
+            - paragraph [ref=e32]: 一个基于 Astro 的现代化博客主题
+            - generic [ref=e33]:
+              - link "GitHub" [ref=e34] [cursor=pointer]:
+                - /url: https://github.com/santisify
+                - img [ref=e35]
+              - link "RSS" [ref=e37] [cursor=pointer]:
+                - /url: /rss.xml
+                - img [ref=e38]
+            - generic [ref=e40]:
+              - generic [ref=e41]:
+                - generic [ref=e42]: "5"
+                - generic [ref=e43]: 文章
+              - generic [ref=e44]:
+                - generic [ref=e45]: 2k
+                - generic [ref=e46]: 字数
+          - generic [ref=e47]:
+            - heading "分类" [level=2] [ref=e48]
+            - generic [ref=e49]:
+              - link "笔记 (2)" [ref=e50] [cursor=pointer]:
+                - /url: /categories/笔记
+              - link "教程 (2)" [ref=e51] [cursor=pointer]:
+                - /url: /categories/教程
+              - link "工具 (1)" [ref=e52] [cursor=pointer]:
+                - /url: /categories/工具
+          - generic [ref=e53]:
+            - heading "标签" [level=2] [ref=e54]
+            - generic [ref=e55]:
+              - link "教程 (3)" [ref=e56] [cursor=pointer]:
+                - /url: /tags/教程
+              - link "Astro (2)" [ref=e57] [cursor=pointer]:
+                - /url: /tags/Astro
+              - link "Markdown (1)" [ref=e58] [cursor=pointer]:
+                - /url: /tags/Markdown
+              - link "CSS (1)" [ref=e59] [cursor=pointer]:
+                - /url: /tags/CSS
+              - link "MDX (1)" [ref=e60] [cursor=pointer]:
+                - /url: /tags/MDX
+              - link "入门 (1)" [ref=e61] [cursor=pointer]:
+                - /url: /tags/入门
+              - link "定制 (1)" [ref=e62] [cursor=pointer]:
+                - /url: /tags/定制
+          - generic [ref=e63]:
+            - heading "随机推荐" [level=2] [ref=e64]
+            - generic [ref=e65]:
+              - link "主题组件与快捷功能" [ref=e66] [cursor=pointer]:
+                - /url: /post/shortcodes
+              - link "欢迎使用 Sify Blog" [ref=e67] [cursor=pointer]:
+                - /url: /post/welcome
+              - link "MDX 与数学公式" [ref=e68] [cursor=pointer]:
+                - /url: /post/mdx-demo
+              - link "从零搭建博客" [ref=e69] [cursor=pointer]:
+                - /url: /post/getting-started
+              - link "Markdown 语法指南" [ref=e70] [cursor=pointer]:
+                - /url: /post/markdown-guide
+      - generic [ref=e71]:
+        - generic [ref=e72]:
+          - img [ref=e74]
+          - generic [ref=e76]:
+            - img "santisify" [ref=e78]
+            - heading "Sify Blog" [level=1] [ref=e79]
+            - paragraph [ref=e80]: 一个基于 Astro 的现代化博客主题
+            - generic [ref=e81]:
+              - link "GitHub" [ref=e82] [cursor=pointer]:
+                - /url: https://github.com/santisify
+                - img [ref=e83]
+              - link "RSS" [ref=e85] [cursor=pointer]:
+                - /url: /rss.xml
+                - img [ref=e86]
+            - generic [ref=e88]:
+              - link "5 文章" [ref=e89] [cursor=pointer]:
+                - /url: /archives
+                - generic [ref=e90]: "5"
+                - generic [ref=e91]: 文章
+              - link "3 分类" [ref=e93] [cursor=pointer]:
+                - /url: /categories
+                - generic [ref=e94]: "3"
+                - generic [ref=e95]: 分类
+              - link "7 标签" [ref=e97] [cursor=pointer]:
+                - /url: /tags
+                - generic [ref=e98]: "7"
+                - generic [ref=e99]: 标签
+        - generic [ref=e100]:
+          - heading "置顶文章" [level=2] [ref=e101]: 置顶文章
+          - article [ref=e104]:
+            - link "欢迎使用 Sify Blog 笔记 置顶 2024-06-01 381 字 1 min read 欢迎使用 Sify Blog Sify Blog 是一个基于 Astro 构建的现代化博客主题，支持 Markdown/MDX、数学公式、代码高亮、搜索、评论等丰富功能。 more..." [ref=e105] [cursor=pointer]:
+              - /url: /post/welcome
+              - img "欢迎使用 Sify Blog" [ref=e107]
+              - generic [ref=e108]:
+                - generic [ref=e109]:
+                  - generic [ref=e110]: 笔记
+                  - generic [ref=e111]:
+                    - img [ref=e112]
+                    - text: 置顶
+                - generic [ref=e114]:
+                  - time [ref=e115]: 2024-06-01
+                  - generic [ref=e116]: 381 字
+                  - generic [ref=e117]: 1 min read
+                - heading "欢迎使用 Sify Blog" [level=2] [ref=e118]
+                - paragraph [ref=e119]: Sify Blog 是一个基于 Astro 构建的现代化博客主题，支持 Markdown/MDX、数学公式、代码高亮、搜索、评论等丰富功能。
+                - generic [ref=e120]: more...
+            - generic [ref=e121]:
+              - link "Astro" [ref=e122] [cursor=pointer]:
+                - /url: /tags/Astro
+              - link "教程" [ref=e123] [cursor=pointer]:
+                - /url: /tags/教程
+        - generic [ref=e124]:
+          - heading "文章列表" [level=2] [ref=e125]: 文章列表
+          - generic [ref=e127]:
+            - article [ref=e128]:
+              - link "Markdown 语法指南 教程 2024-05-20 375 字 2 min read Markdown 语法指南 本主题支持的全部 Markdown 语法示例，包括标题、列表、表格、代码块、引用、图片等。 more..." [ref=e129] [cursor=pointer]:
+                - /url: /post/markdown-guide
+                - img "Markdown 语法指南" [ref=e131]
+                - generic [ref=e132]:
+                  - generic [ref=e134]: 教程
+                  - generic [ref=e135]:
+                    - time [ref=e136]: 2024-05-20
+                    - generic [ref=e137]: 375 字
+                    - generic [ref=e138]: 2 min read
+                  - heading "Markdown 语法指南" [level=2] [ref=e139]
+                  - paragraph [ref=e140]: 本主题支持的全部 Markdown 语法示例，包括标题、列表、表格、代码块、引用、图片等。
+                  - generic [ref=e141]: more...
+              - generic [ref=e142]:
+                - link "Markdown" [ref=e143] [cursor=pointer]:
+                  - /url: /tags/Markdown
+                - link "CSS" [ref=e144] [cursor=pointer]:
+                  - /url: /tags/CSS
+            - article [ref=e145]:
+              - link "MDX 与数学公式 笔记 2024-05-15 358 字 1 min read MDX 与数学公式 演示 MDX 组件嵌入、KaTeX 数学公式渲染和外链卡片功能。 more..." [ref=e146] [cursor=pointer]:
+                - /url: /post/mdx-demo
+                - img "MDX 与数学公式" [ref=e148]
+                - generic [ref=e149]:
+                  - generic [ref=e151]: 笔记
+                  - generic [ref=e152]:
+                    - time [ref=e153]: 2024-05-15
+                    - generic [ref=e154]: 358 字
+                    - generic [ref=e155]: 1 min read
+                  - heading "MDX 与数学公式" [level=2] [ref=e156]
+                  - paragraph [ref=e157]: 演示 MDX 组件嵌入、KaTeX 数学公式渲染和外链卡片功能。
+                  - generic [ref=e158]: more...
+              - generic [ref=e159]:
+                - link "MDX" [ref=e160] [cursor=pointer]:
+                  - /url: /tags/MDX
+                - link "教程" [ref=e161] [cursor=pointer]:
+                  - /url: /tags/教程
+            - article [ref=e162]:
+              - link "从零搭建博客 教程 2024-05-10 501 字 2 min read 从零搭建博客 详细介绍如何基于本主题从零搭建个人博客，包括安装、配置、部署全流程。 more..." [ref=e163] [cursor=pointer]:
+                - /url: /post/getting-started
+                - img "从零搭建博客" [ref=e165]
+                - generic [ref=e166]:
+                  - generic [ref=e168]: 教程
+                  - generic [ref=e169]:
+                    - time [ref=e170]: 2024-05-10
+                    - generic [ref=e171]: 501 字
+                    - generic [ref=e172]: 2 min read
+                  - heading "从零搭建博客" [level=2] [ref=e173]
+                  - paragraph [ref=e174]: 详细介绍如何基于本主题从零搭建个人博客，包括安装、配置、部署全流程。
+                  - generic [ref=e175]: more...
+              - generic [ref=e176]:
+                - link "教程" [ref=e177] [cursor=pointer]:
+                  - /url: /tags/教程
+                - link "入门" [ref=e178] [cursor=pointer]:
+                  - /url: /tags/入门
+            - article [ref=e179]:
+              - link "主题组件与快捷功能 工具 2024-05-05 568 字 2 min read 主题组件与快捷功能 介绍本主题内置的各种快捷功能和 UI 组件，包括主题切换、侧边栏、分页、目录导航等。 more..." [ref=e180] [cursor=pointer]:
+                - /url: /post/shortcodes
+                - img "主题组件与快捷功能" [ref=e182]
+                - generic [ref=e183]:
+                  - generic [ref=e185]: 工具
+                  - generic [ref=e186]:
+                    - time [ref=e187]: 2024-05-05
+                    - generic [ref=e188]: 568 字
+                    - generic [ref=e189]: 2 min read
+                  - heading "主题组件与快捷功能" [level=2] [ref=e190]
+                  - paragraph [ref=e191]: 介绍本主题内置的各种快捷功能和 UI 组件，包括主题切换、侧边栏、分页、目录导航等。
+                  - generic [ref=e192]: more...
+              - generic [ref=e193]:
+                - link "Astro" [ref=e194] [cursor=pointer]:
+                  - /url: /tags/Astro
+                - link "定制" [ref=e195] [cursor=pointer]:
+                  - /url: /tags/定制
+  - contentinfo [ref=e196]:
+    - generic [ref=e197]:
+      - generic [ref=e198]:
+        - generic [ref=e199]: 2k 字
+        - generic [ref=e201]: 5 篇
+      - generic [ref=e202]:
+        - generic [ref=e203]:
+          - text: © 2026
+          - link "santisify" [ref=e204] [cursor=pointer]:
+            - /url: https://santisify.top
+        - generic [ref=e205]: "|"
+        - generic [ref=e206]:
+          - text: Powered by
+          - link "Astro" [ref=e207] [cursor=pointer]:
+            - /url: https://astro.build
+          - text: "&"
+          - link "Tailwind" [ref=e208] [cursor=pointer]:
+            - /url: https://tailwindcss.com/
+      - generic [ref=e209]:
+        - link "首页" [ref=e210] [cursor=pointer]:
+          - /url: /
+        - link "周刊" [ref=e211] [cursor=pointer]:
+          - /url: /weekly
+        - link "文章" [ref=e212] [cursor=pointer]:
+          - /url: /archives
+        - link "友链" [ref=e213] [cursor=pointer]:
+          - /url: /friends
+        - link "关于" [ref=e214] [cursor=pointer]:
+          - /url: /about

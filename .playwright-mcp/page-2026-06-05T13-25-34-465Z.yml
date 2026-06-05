@@ -1,0 +1,231 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - generic [ref=e4]:
+      - link "bowen's blog" [ref=e5] [cursor=pointer]:
+        - /url: /
+        - generic [ref=e6]: bowen's blog
+      - navigation "主导航" [ref=e7]:
+        - link "首页" [ref=e8] [cursor=pointer]:
+          - /url: /
+        - link "周刊" [ref=e9] [cursor=pointer]:
+          - /url: /weekly
+        - generic [ref=e11] [cursor=pointer]:
+          - text: 文章
+          - img [ref=e12]
+        - link "友链" [ref=e14] [cursor=pointer]:
+          - /url: /friends
+        - link "关于" [ref=e15] [cursor=pointer]:
+          - /url: /about
+      - generic [ref=e16]:
+        - button "搜索" [ref=e17]:
+          - img [ref=e18]
+        - button "切换主题" [ref=e20]:
+          - img [ref=e21]
+  - main [ref=e23]:
+    - generic [ref=e25]:
+      - complementary [ref=e26]:
+        - complementary [ref=e28]:
+          - generic [ref=e29]:
+            - img "bowen" [ref=e30]
+            - heading "bowen" [level=2] [ref=e31]
+            - paragraph [ref=e32]: AI in automation
+            - link "RSS" [ref=e34] [cursor=pointer]:
+              - /url: /rss.xml
+              - img [ref=e35]
+            - generic [ref=e37]:
+              - generic [ref=e38]:
+                - generic [ref=e39]: "5"
+                - generic [ref=e40]: 文章
+              - generic [ref=e41]:
+                - generic [ref=e42]: 2k
+                - generic [ref=e43]: 字数
+          - generic [ref=e44]:
+            - heading "分类" [level=2] [ref=e45]
+            - generic [ref=e46]:
+              - link "笔记 (2)" [ref=e47] [cursor=pointer]:
+                - /url: /categories/笔记
+              - link "教程 (2)" [ref=e48] [cursor=pointer]:
+                - /url: /categories/教程
+              - link "工具 (1)" [ref=e49] [cursor=pointer]:
+                - /url: /categories/工具
+          - generic [ref=e50]:
+            - heading "标签" [level=2] [ref=e51]
+            - generic [ref=e52]:
+              - link "教程 (3)" [ref=e53] [cursor=pointer]:
+                - /url: /tags/教程
+              - link "Astro (2)" [ref=e54] [cursor=pointer]:
+                - /url: /tags/Astro
+              - link "Markdown (1)" [ref=e55] [cursor=pointer]:
+                - /url: /tags/Markdown
+              - link "CSS (1)" [ref=e56] [cursor=pointer]:
+                - /url: /tags/CSS
+              - link "MDX (1)" [ref=e57] [cursor=pointer]:
+                - /url: /tags/MDX
+              - link "入门 (1)" [ref=e58] [cursor=pointer]:
+                - /url: /tags/入门
+              - link "定制 (1)" [ref=e59] [cursor=pointer]:
+                - /url: /tags/定制
+          - generic [ref=e60]:
+            - heading "随机推荐" [level=2] [ref=e61]
+            - generic [ref=e62]:
+              - link "欢迎使用 Sify Blog" [ref=e63] [cursor=pointer]:
+                - /url: /post/welcome
+              - link "Markdown 语法指南" [ref=e64] [cursor=pointer]:
+                - /url: /post/markdown-guide
+              - link "MDX 与数学公式" [ref=e65] [cursor=pointer]:
+                - /url: /post/mdx-demo
+              - link "主题组件与快捷功能" [ref=e66] [cursor=pointer]:
+                - /url: /post/shortcodes
+              - link "从零搭建博客" [ref=e67] [cursor=pointer]:
+                - /url: /post/getting-started
+      - generic [ref=e68]:
+        - generic [ref=e69]:
+          - img [ref=e71]
+          - generic [ref=e73]:
+            - img "bowen" [ref=e75]
+            - heading "bowen's blog" [level=1] [ref=e76]
+            - paragraph [ref=e77]: AI in automation
+            - link "RSS" [ref=e79] [cursor=pointer]:
+              - /url: /rss.xml
+              - img [ref=e80]
+            - generic [ref=e82]:
+              - link "5 文章" [ref=e83] [cursor=pointer]:
+                - /url: /archives
+                - generic [ref=e84]: "5"
+                - generic [ref=e85]: 文章
+              - link "3 分类" [ref=e87] [cursor=pointer]:
+                - /url: /categories
+                - generic [ref=e88]: "3"
+                - generic [ref=e89]: 分类
+              - link "7 标签" [ref=e91] [cursor=pointer]:
+                - /url: /tags
+                - generic [ref=e92]: "7"
+                - generic [ref=e93]: 标签
+        - generic [ref=e94]:
+          - heading "置顶文章" [level=2] [ref=e95]: 置顶文章
+          - article [ref=e98]:
+            - link "欢迎使用 Sify Blog 笔记 置顶 2024-06-01 381 字 1 min read 欢迎使用 Sify Blog Sify Blog 是一个基于 Astro 构建的现代化博客主题，支持 Markdown/MDX、数学公式、代码高亮、搜索、评论等丰富功能。 more..." [ref=e99] [cursor=pointer]:
+              - /url: /post/welcome
+              - img "欢迎使用 Sify Blog" [ref=e101]
+              - generic [ref=e102]:
+                - generic [ref=e103]:
+                  - generic [ref=e104]: 笔记
+                  - generic [ref=e105]:
+                    - img [ref=e106]
+                    - text: 置顶
+                - generic [ref=e108]:
+                  - time [ref=e109]: 2024-06-01
+                  - generic [ref=e110]: 381 字
+                  - generic [ref=e111]: 1 min read
+                - heading "欢迎使用 Sify Blog" [level=2] [ref=e112]
+                - paragraph [ref=e113]: Sify Blog 是一个基于 Astro 构建的现代化博客主题，支持 Markdown/MDX、数学公式、代码高亮、搜索、评论等丰富功能。
+                - generic [ref=e114]: more...
+            - generic [ref=e115]:
+              - link "Astro" [ref=e116] [cursor=pointer]:
+                - /url: /tags/Astro
+              - link "教程" [ref=e117] [cursor=pointer]:
+                - /url: /tags/教程
+        - generic [ref=e118]:
+          - heading "文章列表" [level=2] [ref=e119]: 文章列表
+          - generic [ref=e121]:
+            - article [ref=e122]:
+              - link "Markdown 语法指南 教程 2024-05-20 375 字 2 min read Markdown 语法指南 本主题支持的全部 Markdown 语法示例，包括标题、列表、表格、代码块、引用、图片等。 more..." [ref=e123] [cursor=pointer]:
+                - /url: /post/markdown-guide
+                - img "Markdown 语法指南" [ref=e125]
+                - generic [ref=e126]:
+                  - generic [ref=e128]: 教程
+                  - generic [ref=e129]:
+                    - time [ref=e130]: 2024-05-20
+                    - generic [ref=e131]: 375 字
+                    - generic [ref=e132]: 2 min read
+                  - heading "Markdown 语法指南" [level=2] [ref=e133]
+                  - paragraph [ref=e134]: 本主题支持的全部 Markdown 语法示例，包括标题、列表、表格、代码块、引用、图片等。
+                  - generic [ref=e135]: more...
+              - generic [ref=e136]:
+                - link "Markdown" [ref=e137] [cursor=pointer]:
+                  - /url: /tags/Markdown
+                - link "CSS" [ref=e138] [cursor=pointer]:
+                  - /url: /tags/CSS
+            - article [ref=e139]:
+              - link "MDX 与数学公式 笔记 2024-05-15 358 字 1 min read MDX 与数学公式 演示 MDX 组件嵌入、KaTeX 数学公式渲染和外链卡片功能。 more..." [ref=e140] [cursor=pointer]:
+                - /url: /post/mdx-demo
+                - img "MDX 与数学公式" [ref=e142]
+                - generic [ref=e143]:
+                  - generic [ref=e145]: 笔记
+                  - generic [ref=e146]:
+                    - time [ref=e147]: 2024-05-15
+                    - generic [ref=e148]: 358 字
+                    - generic [ref=e149]: 1 min read
+                  - heading "MDX 与数学公式" [level=2] [ref=e150]
+                  - paragraph [ref=e151]: 演示 MDX 组件嵌入、KaTeX 数学公式渲染和外链卡片功能。
+                  - generic [ref=e152]: more...
+              - generic [ref=e153]:
+                - link "MDX" [ref=e154] [cursor=pointer]:
+                  - /url: /tags/MDX
+                - link "教程" [ref=e155] [cursor=pointer]:
+                  - /url: /tags/教程
+            - article [ref=e156]:
+              - link "从零搭建博客 教程 2024-05-10 501 字 2 min read 从零搭建博客 详细介绍如何基于本主题从零搭建个人博客，包括安装、配置、部署全流程。 more..." [ref=e157] [cursor=pointer]:
+                - /url: /post/getting-started
+                - img "从零搭建博客" [ref=e159]
+                - generic [ref=e160]:
+                  - generic [ref=e162]: 教程
+                  - generic [ref=e163]:
+                    - time [ref=e164]: 2024-05-10
+                    - generic [ref=e165]: 501 字
+                    - generic [ref=e166]: 2 min read
+                  - heading "从零搭建博客" [level=2] [ref=e167]
+                  - paragraph [ref=e168]: 详细介绍如何基于本主题从零搭建个人博客，包括安装、配置、部署全流程。
+                  - generic [ref=e169]: more...
+              - generic [ref=e170]:
+                - link "教程" [ref=e171] [cursor=pointer]:
+                  - /url: /tags/教程
+                - link "入门" [ref=e172] [cursor=pointer]:
+                  - /url: /tags/入门
+            - article [ref=e173]:
+              - link "主题组件与快捷功能 工具 2024-05-05 568 字 2 min read 主题组件与快捷功能 介绍本主题内置的各种快捷功能和 UI 组件，包括主题切换、侧边栏、分页、目录导航等。 more..." [ref=e174] [cursor=pointer]:
+                - /url: /post/shortcodes
+                - img "主题组件与快捷功能" [ref=e176]
+                - generic [ref=e177]:
+                  - generic [ref=e179]: 工具
+                  - generic [ref=e180]:
+                    - time [ref=e181]: 2024-05-05
+                    - generic [ref=e182]: 568 字
+                    - generic [ref=e183]: 2 min read
+                  - heading "主题组件与快捷功能" [level=2] [ref=e184]
+                  - paragraph [ref=e185]: 介绍本主题内置的各种快捷功能和 UI 组件，包括主题切换、侧边栏、分页、目录导航等。
+                  - generic [ref=e186]: more...
+              - generic [ref=e187]:
+                - link "Astro" [ref=e188] [cursor=pointer]:
+                  - /url: /tags/Astro
+                - link "定制" [ref=e189] [cursor=pointer]:
+                  - /url: /tags/定制
+  - contentinfo [ref=e190]:
+    - generic [ref=e191]:
+      - generic [ref=e192]:
+        - generic [ref=e193]: 2k 字
+        - generic [ref=e195]: 5 篇
+      - generic [ref=e196]:
+        - generic [ref=e197]:
+          - text: © 2026
+          - link "bowen" [ref=e198] [cursor=pointer]:
+            - /url: https://santisify.top
+        - generic [ref=e199]: "|"
+        - generic [ref=e200]:
+          - text: Powered by
+          - link "Astro" [ref=e201] [cursor=pointer]:
+            - /url: https://astro.build
+          - text: "&"
+          - link "Tailwind" [ref=e202] [cursor=pointer]:
+            - /url: https://tailwindcss.com/
+      - generic [ref=e203]:
+        - link "首页" [ref=e204] [cursor=pointer]:
+          - /url: /
+        - link "周刊" [ref=e205] [cursor=pointer]:
+          - /url: /weekly
+        - link "文章" [ref=e206] [cursor=pointer]:
+          - /url: /archives
+        - link "友链" [ref=e207] [cursor=pointer]:
+          - /url: /friends
+        - link "关于" [ref=e208] [cursor=pointer]:
+          - /url: /about

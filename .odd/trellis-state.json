@@ -1,0 +1,172 @@
+{
+  "version": "0.1.0",
+  "metadata": {
+    "initialisedAt": "2026-06-05T06:00:05.538Z",
+    "lastSaved": null,
+    "sourceLegacyVersion": null,
+    "migratedFromLegacy": false
+  },
+  "project": {
+    "name": "tech-blog",
+    "summary": "技术博客，分享AI学习经验与日常随笔，面向学生和AI初学者",
+    "schoolType": "other",
+    "jurisdiction": "international",
+    "trustContext": "single-school",
+    "technicalConfidence": "guided",
+    "primaryDomain": "other"
+  },
+  "governance": {
+    "serviceOwner": "项目创建者（自动化专业学生）",
+    "operationalOwner": "项目创建者",
+    "approver": "项目创建者",
+    "dpoContact": null,
+    "safeguardingOwner": null,
+    "reviewCadence": "self-review",
+    "handoverRequired": false
+  },
+  "personas": [
+    {
+      "name": "博文",
+      "approved": true,
+      "acidTest": true,
+      "role": "CS 低年级学生",
+      "identity": "CS 相关专业低年级学生，刚学了一点编程和 AI，处于入门阶段",
+      "constraints": ["排版太乱", "广告太多", "代码跑不通"],
+      "environment": "手机和电脑，网络稳定",
+      "triggers": ["课堂启发", "闲暇学习", "项目卡住找参考"]
+    }
+  ],
+  "outcomes": [
+    {
+      "name": "博文的 AI 项目探索之旅",
+      "approved": true,
+      "buildStatus": "complete",
+      "persona": "博文",
+      "trigger": "上课无聊，想随便逛逛看看最近有什么 AI 相关的项目",
+      "verification": ["学到新知识", "程序跑通", "找到契合的skill"],
+      "contracts": ["文章阅读量+1"],
+      "dependencies": ["文章已存在", "首页可访问"]
+    },
+    {
+      "name": "博文的博客更新之旅",
+      "approved": true,
+      "buildStatus": "complete",
+      "persona": "作者",
+      "trigger": "想写点东西的时候，没有固定频率",
+      "verification": ["网址看到新文章", "Vercel部署通知"],
+      "contracts": ["新文章出现在首页", "分类标签更新", "每日热力图数据"],
+      "dependencies": ["博客框架已搭建", "分类标签已定义"]
+    }
+  ],
+  "contracts": {
+    "mapped": true,
+    "entities": ["博客框架", "文章", "分类标签", "阅读量", "热力图"],
+    "systemBoundaries": ["Vercel 部署"],
+    "integrationPoints": ["Git push → Vercel 自动部署"],
+    "lifecycleTransitions": ["Markdown → 文章发布"],
+    "sensitiveActionOwners": ["项目创建者"]
+  },
+  "architecture": {
+    "tenancyDecision": "single-tenant",
+    "storagePattern": "markdown-files + vercel-kv",
+    "roleAccessModel": "public-read, author-git-write",
+    "auditBoundary": "git-history",
+    "aggregationBoundary": "single-blog",
+    "recoveryAssumptions": ["Git history", "Vercel deployment history"]
+  },
+  "uiUx": {
+    "journeyMaps": [],
+    "keyScreens": [],
+    "mobileExpectations": [],
+    "accessibilityExpectations": [
+      "wcag-2.1-aa"
+    ],
+    "highStakesInteractionPatterns": []
+  },
+  "compliance": {
+    "regimeProfile": "baseline",
+    "childIdentifiableData": false,
+    "highStakesDecisions": false,
+    "externalAccess": {
+      "parents": false,
+      "students": false
+    },
+    "storageMode": null,
+    "deploymentRegion": null,
+    "retentionPolicies": [],
+    "reviewGateTriggers": [],
+    "manifestVersion": "v1"
+  },
+  "delivery": {
+    "framework": "astro",
+    "uiSystem": "tailwind",
+    "dataAccessMode": "markdown-files",
+    "orm": null,
+    "testingLayers": ["vitest"],
+    "hosting": "vercel",
+    "emailProvider": null
+  },
+  "operations": {
+    "backupApproach": null,
+    "restoreApproach": null,
+    "handoverPlan": null,
+    "archiveRolloverRules": [],
+    "supportResponsibilities": []
+  },
+  "plan": {
+    "foundationPhaseReady": true,
+    "outcomeOrder": ["博文的 AI 项目探索之旅", "博文的博客更新之旅"],
+    "dependencies": [
+      { "outcome": "博文的博客更新之旅", "requires": "博客框架已搭建" },
+      { "outcome": "博文的 AI 项目探索之旅", "requires": "文章已存在" }
+    ],
+    "verificationGates": [
+      "首页可访问",
+      "文章列表正常显示",
+      "文章详情页可阅读",
+      "分类标签可筛选"
+    ],
+    "deliveryMilestones": [
+      "Vercel 部署成功",
+      "RSS 可订阅"
+    ],
+    "planApproved": true,
+    "sessionBriefCount": 0,
+    "sessionBriefExported": false
+  },
+  "verification": {
+    "browserChecks": [],
+    "contractChecks": [],
+    "acceptanceConditions": [],
+    "unresolvedRisks": [],
+    "briefConfirmed": false,
+    "verificationConfirmed": false,
+    "buildMode": "idle",
+    "debugSession": false,
+    "debugStrategy": null,
+    "debugTarget": null,
+    "debugSummary": null,
+    "currentBuildPhase": null,
+    "buildPhase": null,
+    "swarmActive": false
+  },
+  "inspection": {
+    "dataSummaryReady": false,
+    "accessSummaryReady": false,
+    "changeLogReady": false,
+    "safeguardsSummaryReady": false
+  },
+  "activatedModules": [
+    "accessibility",
+    "audit",
+    "compliance-manifest",
+    "data-protection",
+    "governance",
+    "identity-access",
+    "inspection-pack",
+    "operations",
+    "verification"
+  ],
+  "activatedDomainPacks": [],
+  "currentStage": "build"
+}

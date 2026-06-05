@@ -1,0 +1,218 @@
+{
+  "enabledMcpjsonServers": [
+    "odd-flow"
+  ],
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Agent",
+        "hooks": [
+          {
+            "type": "command",
+            "command": ".claude/hooks/trellis.sh brief-gate",
+            "timeout": 5,
+            "statusMessage": "Trellis brief gate..."
+          },
+          {
+            "type": "command",
+            "command": ".claude/hooks/trellis.sh build-gate",
+            "timeout": 5,
+            "statusMessage": "Trellis build gate..."
+          },
+          {
+            "type": "command",
+            "command": ".claude/hooks/trellis.sh agent-token-mint",
+            "timeout": 5,
+            "statusMessage": "Trellis agent token..."
+          }
+        ]
+      },
+      {
+        "matcher": "Write",
+        "hooks": [
+          {
+            "type": "command",
+            "command": ".claude/hooks/trellis.sh swarm-write",
+            "timeout": 5,
+            "statusMessage": "Trellis swarm write gate..."
+          },
+          {
+            "type": "command",
+            "command": ".claude/hooks/trellis.sh verify-gate",
+            "timeout": 5,
+            "statusMessage": "Trellis verification gate..."
+          },
+          {
+            "type": "command",
+            "command": ".claude/hooks/trellis.sh confirm-gate",
+            "timeout": 5,
+            "statusMessage": "Trellis confirm gate..."
+          }
+        ]
+      },
+      {
+        "matcher": "Edit",
+        "hooks": [
+          {
+            "type": "command",
+            "command": ".claude/hooks/trellis.sh swarm-write",
+            "timeout": 5,
+            "statusMessage": "Trellis swarm write gate..."
+          },
+          {
+            "type": "command",
+            "command": ".claude/hooks/trellis.sh verify-gate",
+            "timeout": 5,
+            "statusMessage": "Trellis verification gate..."
+          },
+          {
+            "type": "command",
+            "command": ".claude/hooks/trellis.sh confirm-gate",
+            "timeout": 5,
+            "statusMessage": "Trellis confirm gate..."
+          }
+        ]
+      }
+    ],
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": ".claude/hooks/trellis.sh swarm-guard",
+            "timeout": 5,
+            "statusMessage": "Trellis swarm guard..."
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": ".claude/hooks/trellis.sh dispatch-stop",
+            "timeout": 5,
+            "statusMessage": "Trellis dispatch stop..."
+          }
+        ]
+      }
+    ],
+    "PostToolUse": [
+      {
+        "matcher": "Write",
+        "hooks": [
+          {
+            "type": "command",
+            "command": ".claude/hooks/trellis.sh agent-token-refresh",
+            "timeout": 5,
+            "statusMessage": "Trellis agent token refresh..."
+          },
+          {
+            "type": "command",
+            "command": ".claude/hooks/trellis.sh plan-complete-gate",
+            "timeout": 5,
+            "statusMessage": "Trellis plan complete gate..."
+          }
+        ]
+      },
+      {
+        "matcher": "Edit",
+        "hooks": [
+          {
+            "type": "command",
+            "command": ".claude/hooks/trellis.sh agent-token-refresh",
+            "timeout": 5,
+            "statusMessage": "Trellis agent token refresh..."
+          },
+          {
+            "type": "command",
+            "command": ".claude/hooks/trellis.sh plan-complete-gate",
+            "timeout": 5,
+            "statusMessage": "Trellis plan complete gate..."
+          }
+        ]
+      },
+      {
+        "matcher": "Bash",
+        "hooks": [
+          {
+            "type": "command",
+            "command": ".claude/hooks/trellis.sh session-save",
+            "timeout": 10,
+            "statusMessage": "Trellis session save..."
+          }
+        ]
+      },
+      {
+        "matcher": "mcp__odd-flow__memory_store",
+        "hooks": [
+          {
+            "type": "command",
+            "command": ".claude/hooks/trellis.sh store-validate",
+            "timeout": 5,
+            "statusMessage": "Trellis store validate..."
+          }
+        ]
+      },
+      {
+        "matcher": "mcp__odd-flow__coordination_sync",
+        "hooks": [
+          {
+            "type": "command",
+            "command": ".claude/hooks/trellis.sh sync-validate",
+            "timeout": 5,
+            "statusMessage": "Trellis sync validate..."
+          }
+        ]
+      },
+      {
+        "matcher": "Write",
+        "hooks": [
+          {
+            "type": "command",
+            "command": ".claude/hooks/trellis.sh code-quality",
+            "timeout": 5,
+            "statusMessage": "Trellis code quality..."
+          },
+          {
+            "type": "command",
+            "command": ".claude/hooks/trellis.sh security-quality",
+            "timeout": 5,
+            "statusMessage": "Trellis security quality..."
+          },
+          {
+            "type": "command",
+            "command": ".claude/hooks/trellis.sh brief-quality",
+            "timeout": 5,
+            "statusMessage": "Trellis brief quality..."
+          },
+          {
+            "type": "command",
+            "command": ".claude/hooks/trellis.sh outcome-quality",
+            "timeout": 5,
+            "statusMessage": "Trellis outcome quality..."
+          }
+        ]
+      },
+      {
+        "matcher": "Edit",
+        "hooks": [
+          {
+            "type": "command",
+            "command": ".claude/hooks/trellis.sh code-quality",
+            "timeout": 5,
+            "statusMessage": "Trellis code quality..."
+          },
+          {
+            "type": "command",
+            "command": ".claude/hooks/trellis.sh security-quality",
+            "timeout": 5,
+            "statusMessage": "Trellis security quality..."
+          }
+        ]
+      }
+    ]
+  },
+  "enableAllProjectMcpServers": true
+}

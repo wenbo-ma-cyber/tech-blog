@@ -1,0 +1,817 @@
+- generic [ref=e2]:
+  - generic [ref=e3]:
+    - link "Skip to content" [ref=e4] [cursor=pointer]:
+      - /url: "#start-of-content"
+    - banner [ref=e6]:
+      - heading "Navigation Menu" [level=2] [ref=e7]
+      - generic [ref=e8]:
+        - link "Homepage" [ref=e10] [cursor=pointer]:
+          - /url: /
+          - img [ref=e11]
+        - generic [ref=e13]:
+          - navigation "Global" [ref=e16]:
+            - list [ref=e17]:
+              - listitem [ref=e18]:
+                - button "Platform" [ref=e20] [cursor=pointer]:
+                  - text: Platform
+                  - img [ref=e21]
+              - listitem [ref=e23]:
+                - button "Solutions" [ref=e25] [cursor=pointer]:
+                  - text: Solutions
+                  - img [ref=e26]
+              - listitem [ref=e28]:
+                - button "Resources" [ref=e30] [cursor=pointer]:
+                  - text: Resources
+                  - img [ref=e31]
+              - listitem [ref=e33]:
+                - button "Open Source" [ref=e35] [cursor=pointer]:
+                  - text: Open Source
+                  - img [ref=e36]
+              - listitem [ref=e38]:
+                - button "Enterprise" [ref=e40] [cursor=pointer]:
+                  - text: Enterprise
+                  - img [ref=e41]
+              - listitem [ref=e43]:
+                - link "Pricing" [ref=e44] [cursor=pointer]:
+                  - /url: https://github.com/pricing
+                  - generic [ref=e45]: Pricing
+          - generic [ref=e46]:
+            - button "Search or jump to…" [ref=e49] [cursor=pointer]:
+              - img [ref=e51]
+            - link "Sign in" [ref=e54] [cursor=pointer]:
+              - /url: /login?return_to=https%3A%2F%2Fgithub.com%2Fsantisify%2Fastro-theme-sify
+            - link "Sign up" [ref=e55] [cursor=pointer]:
+              - /url: /signup?ref_cta=Sign+up&ref_loc=header+logged+out&ref_page=%2F%3Cuser-name%3E%2F%3Crepo-name%3E&source=header-repo&source_repo=santisify%2Fastro-theme-sify
+            - button "Appearance settings" [ref=e58] [cursor=pointer]:
+              - img
+  - main [ref=e62]:
+    - generic [ref=e63]:
+      - generic [ref=e64]:
+        - generic [ref=e66]:
+          - img [ref=e67]
+          - link "santisify" [ref=e70] [cursor=pointer]:
+            - /url: /santisify
+          - generic [ref=e71]: /
+          - strong [ref=e72]:
+            - link "astro-theme-sify" [ref=e73] [cursor=pointer]:
+              - /url: /santisify/astro-theme-sify
+          - generic [ref=e74]: Public
+        - generic [ref=e75]:
+          - list:
+            - listitem [ref=e76]:
+              - link "You must be signed in to change notification settings" [ref=e77] [cursor=pointer]:
+                - /url: /login?return_to=%2Fsantisify%2Fastro-theme-sify
+                - img [ref=e78]
+                - text: Notifications
+            - listitem [ref=e80]:
+              - link "Fork 1" [ref=e81] [cursor=pointer]:
+                - /url: /login?return_to=%2Fsantisify%2Fastro-theme-sify
+                - img [ref=e82]
+                - text: Fork
+                - generic "1" [ref=e84]
+            - listitem [ref=e85]:
+              - link "You must be signed in to star a repository" [ref=e87] [cursor=pointer]:
+                - /url: /login?return_to=%2Fsantisify%2Fastro-theme-sify
+                - img [ref=e88]
+                - text: Star
+                - generic "4 users starred this repository" [ref=e90]: "4"
+      - navigation "Repository" [ref=e91]:
+        - list [ref=e92]:
+          - listitem [ref=e93]:
+            - link "Code" [ref=e94] [cursor=pointer]:
+              - /url: /santisify/astro-theme-sify
+              - img [ref=e95]
+              - generic [ref=e97]: Code
+          - listitem [ref=e98]:
+            - link "Issues" [ref=e99] [cursor=pointer]:
+              - /url: /santisify/astro-theme-sify/issues
+              - img [ref=e100]
+              - generic [ref=e103]: Issues
+          - listitem [ref=e104]:
+            - link "Pull requests" [ref=e105] [cursor=pointer]:
+              - /url: /santisify/astro-theme-sify/pulls
+              - img [ref=e106]
+              - generic [ref=e108]: Pull requests
+          - listitem [ref=e109]:
+            - link "Actions" [ref=e110] [cursor=pointer]:
+              - /url: /santisify/astro-theme-sify/actions
+              - img [ref=e111]
+              - generic [ref=e113]: Actions
+          - listitem [ref=e114]:
+            - link "Projects" [ref=e115] [cursor=pointer]:
+              - /url: /santisify/astro-theme-sify/projects
+              - img [ref=e116]
+              - generic [ref=e118]: Projects
+          - listitem [ref=e119]:
+            - link "Security and quality" [ref=e120] [cursor=pointer]:
+              - /url: /santisify/astro-theme-sify/security
+              - img [ref=e121]
+              - generic [ref=e123]: Security and quality
+          - listitem [ref=e124]:
+            - link "Insights" [ref=e125] [cursor=pointer]:
+              - /url: /santisify/astro-theme-sify/pulse
+              - img [ref=e126]
+              - generic [ref=e128]: Insights
+    - generic [ref=e141]:
+      - heading "santisify/astro-theme-sify" [level=1] [ref=e143]
+      - generic [ref=e144]:
+        - generic [ref=e147]:
+          - generic [ref=e148]:
+            - generic [ref=e149]:
+              - button "main branch" [ref=e151] [cursor=pointer]:
+                - generic [ref=e152]:
+                  - generic [ref=e154]:
+                    - img [ref=e156]
+                    - generic [ref=e159]: main
+                  - generic:
+                    - img
+              - generic [ref=e160]:
+                - link "Go to Branches page" [ref=e161] [cursor=pointer]:
+                  - /url: /santisify/astro-theme-sify/branches
+                  - img [ref=e162]
+                - link "Go to Tags page" [ref=e164] [cursor=pointer]:
+                  - /url: /santisify/astro-theme-sify/tags
+                  - img [ref=e165]
+            - button "Code" [ref=e168] [cursor=pointer]:
+              - generic [ref=e169]:
+                - generic:
+                  - img
+                - generic [ref=e170]: Code
+                - generic:
+                  - img
+          - generic [ref=e171]:
+            - generic [ref=e172]:
+              - heading "Folders and files" [level=2] [ref=e173]
+              - table "Folders and files" [ref=e174]:
+                - rowgroup:
+                  - row "Name Last commit message Last commit date":
+                    - columnheader "Name"
+                    - columnheader "Last commit message":
+                      - generic "Last commit message"
+                    - columnheader "Last commit date":
+                      - generic "Last commit date"
+                - rowgroup [ref=e175]:
+                  - row "Latest commit History 1 Commit" [ref=e176]:
+                    - cell "Latest commit History 1 Commit" [ref=e177]:
+                      - generic [ref=e178]:
+                        - heading "Latest commit" [level=2] [ref=e179]
+                        - generic [ref=e182]:
+                          - heading "History" [level=2] [ref=e183]
+                          - link "1 Commit" [ref=e184] [cursor=pointer]:
+                            - /url: /santisify/astro-theme-sify/commits/main/
+                            - generic [ref=e185]:
+                              - generic:
+                                - img
+                              - generic [ref=e186]: 1 Commit
+                  - row "public, (Directory)" [ref=e187]:
+                    - cell "public, (Directory)" [ref=e188]:
+                      - generic [ref=e189]:
+                        - img [ref=e190]
+                        - link "public, (Directory)" [ref=e195] [cursor=pointer]:
+                          - /url: /santisify/astro-theme-sify/tree/main/public
+                          - text: public
+                    - cell [ref=e196]
+                    - cell [ref=e198]
+                  - row "src, (Directory)" [ref=e201]:
+                    - cell "src, (Directory)" [ref=e202]:
+                      - generic [ref=e203]:
+                        - img [ref=e204]
+                        - link "src, (Directory)" [ref=e209] [cursor=pointer]:
+                          - /url: /santisify/astro-theme-sify/tree/main/src
+                          - text: src
+                    - cell [ref=e210]
+                    - cell [ref=e212]
+                  - row ".gitignore, (File)" [ref=e215]:
+                    - cell ".gitignore, (File)" [ref=e216]:
+                      - generic [ref=e217]:
+                        - img [ref=e218]
+                        - link ".gitignore, (File)" [ref=e223] [cursor=pointer]:
+                          - /url: /santisify/astro-theme-sify/blob/main/.gitignore
+                          - text: .gitignore
+                    - cell [ref=e224]
+                    - cell [ref=e226]
+                  - row "README.md, (File)" [ref=e229]:
+                    - cell "README.md, (File)" [ref=e230]:
+                      - generic [ref=e231]:
+                        - img [ref=e232]
+                        - link "README.md, (File)" [ref=e237] [cursor=pointer]:
+                          - /url: /santisify/astro-theme-sify/blob/main/README.md
+                          - text: README.md
+                    - cell [ref=e238]
+                    - cell [ref=e240]
+                  - row "astro.config.ts, (File)" [ref=e243]:
+                    - cell "astro.config.ts, (File)" [ref=e244]:
+                      - generic [ref=e245]:
+                        - img [ref=e246]
+                        - link "astro.config.ts, (File)" [ref=e251] [cursor=pointer]:
+                          - /url: /santisify/astro-theme-sify/blob/main/astro.config.ts
+                          - text: astro.config.ts
+                    - cell [ref=e252]
+                    - cell [ref=e254]
+                  - row "package.json, (File)" [ref=e257]:
+                    - cell "package.json, (File)" [ref=e258]:
+                      - generic [ref=e259]:
+                        - img [ref=e260]
+                        - link "package.json, (File)" [ref=e265] [cursor=pointer]:
+                          - /url: /santisify/astro-theme-sify/blob/main/package.json
+                          - text: package.json
+                    - cell [ref=e266]
+                    - cell [ref=e268]
+                  - row "tsconfig.json, (File)" [ref=e271]:
+                    - cell "tsconfig.json, (File)" [ref=e272]:
+                      - generic [ref=e273]:
+                        - img [ref=e274]
+                        - link "tsconfig.json, (File)" [ref=e279] [cursor=pointer]:
+                          - /url: /santisify/astro-theme-sify/blob/main/tsconfig.json
+                          - text: tsconfig.json
+                    - cell [ref=e280]
+                    - cell [ref=e282]
+            - generic [ref=e286]:
+              - generic [ref=e287]:
+                - heading "Repository files navigation" [level=2] [ref=e288]
+                - navigation "Repository files" [ref=e289]:
+                  - list [ref=e290]:
+                    - listitem [ref=e291]:
+                      - link "README" [ref=e292] [cursor=pointer]:
+                        - /url: "#"
+                        - img [ref=e294]
+                        - generic [ref=e296]: README
+                - button "Outline" [ref=e297] [cursor=pointer]:
+                  - img [ref=e298]
+              - article [ref=e301]:
+                - generic [ref=e302]:
+                  - heading "Sify Blog" [level=1] [ref=e303]
+                  - 'link "Permalink: Sify Blog" [ref=e304] [cursor=pointer]':
+                    - /url: "#sify-blog"
+                    - img [ref=e305]
+                - paragraph [ref=e307]: 基于 Astro 6 + Tailwind CSS v4 的现代化博客主题，支持亮色/暗色模式、MDX、数学公式、全站搜索、评论系统。
+                - paragraph [ref=e308]:
+                  - link "Astro" [ref=e309] [cursor=pointer]:
+                    - /url: https://camo.githubusercontent.com/23f5e6c085ea80aeb0fc5313805a62367df508f0890c463d6ae37754703b8bd0/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f417374726f2d362e782d4243353245453f6c6f676f3d617374726f
+                    - img "Astro" [ref=e310]
+                  - link "Tailwind" [ref=e311] [cursor=pointer]:
+                    - /url: https://camo.githubusercontent.com/2db2354c8430a44626c136365db7be01a666adc121bf4c96d98c52a209e44f88/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f5461696c77696e642d76342d3036423644343f6c6f676f3d7461696c77696e64637373
+                    - img "Tailwind" [ref=e312]
+                  - link "License" [ref=e313] [cursor=pointer]:
+                    - /url: https://camo.githubusercontent.com/b8cadaa967891081f8f165695470689986c028821dd8a040132f6e661795dc0d/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f6c6963656e73652d4d49542d626c7565
+                    - img "License" [ref=e314]
+                - generic [ref=e315]:
+                  - heading "特性" [level=2] [ref=e316]
+                  - 'link "Permalink: 特性" [ref=e317] [cursor=pointer]':
+                    - /url: "#特性"
+                    - img [ref=e318]
+                - list [ref=e320]:
+                  - listitem [ref=e321]:
+                    - strong [ref=e322]: Markdown / MDX
+                    - text: — 支持标准 Markdown 和 JSX 内嵌组件
+                  - listitem [ref=e323]:
+                    - strong [ref=e324]: KaTeX 数学公式
+                    - text: — 行内与块级 LaTeX 数学公式渲染
+                  - listitem [ref=e325]:
+                    - strong [ref=e326]: 代码高亮
+                    - text: — Shiki 语法高亮 + 一键复制按钮
+                  - listitem [ref=e327]:
+                    - strong [ref=e328]: 暗色模式
+                    - text: — 跟随系统偏好 + 手动切换，
+                    - code [ref=e329]: localStorage
+                    - text: 持久化
+                  - listitem [ref=e330]:
+                    - strong [ref=e331]: 全站搜索
+                    - text: —
+                    - code [ref=e332]: Ctrl+K
+                    - text: 唤出，匹配标题/正文，高亮显示
+                  - listitem [ref=e333]:
+                    - strong [ref=e334]: Waline 评论
+                    - text: — 开箱即用的评论系统
+                  - listitem [ref=e335]:
+                    - strong [ref=e336]: 友链页面
+                    - text: — 好友链接 + 友链圈文章动态
+                  - listitem [ref=e337]:
+                    - strong [ref=e338]: 文章封面
+                    - text: — 支持远程 URL 和本地图片
+                  - listitem [ref=e339]:
+                    - strong [ref=e340]: RSS 订阅
+                    - text: — 自动生成
+                    - code [ref=e341]: /rss.xml
+                  - listitem [ref=e342]:
+                    - strong [ref=e343]: 响应式设计
+                    - text: — 桌面端双栏 + 移动端抽屉侧边栏
+                  - listitem [ref=e344]:
+                    - strong [ref=e345]: SEO 优化
+                    - text: — Open Graph、Twitter Card、Canonical URL
+                  - listitem [ref=e346]:
+                    - strong [ref=e347]: 侧边栏
+                    - text: — 个人信息、分类/标签云、随机推荐
+                - generic [ref=e348]:
+                  - heading "技术栈" [level=2] [ref=e349]
+                  - 'link "Permalink: 技术栈" [ref=e350] [cursor=pointer]':
+                    - /url: "#技术栈"
+                    - img [ref=e351]
+                - table [ref=e354]:
+                  - rowgroup [ref=e355]:
+                    - row "技术 用途" [ref=e356]:
+                      - columnheader "技术" [ref=e357]
+                      - columnheader "用途" [ref=e358]
+                  - rowgroup [ref=e359]:
+                    - row "Astro 6 静态站点生成" [ref=e360]:
+                      - cell "Astro 6" [ref=e361]:
+                        - link "Astro 6" [ref=e362] [cursor=pointer]:
+                          - /url: https://astro.build
+                      - cell "静态站点生成" [ref=e363]
+                    - row "Tailwind CSS v4 CSS 框架" [ref=e364]:
+                      - cell "Tailwind CSS v4" [ref=e365]:
+                        - link "Tailwind CSS v4" [ref=e366] [cursor=pointer]:
+                          - /url: https://tailwindcss.com
+                      - cell "CSS 框架" [ref=e367]
+                    - row "Shiki 代码语法高亮" [ref=e368]:
+                      - cell "Shiki" [ref=e369]:
+                        - link "Shiki" [ref=e370] [cursor=pointer]:
+                          - /url: https://shiki.style
+                      - cell "代码语法高亮" [ref=e371]
+                    - row "KaTeX 数学公式渲染" [ref=e372]:
+                      - cell "KaTeX" [ref=e373]:
+                        - link "KaTeX" [ref=e374] [cursor=pointer]:
+                          - /url: https://katex.org
+                      - cell "数学公式渲染" [ref=e375]
+                    - row "MDX Markdown + JSX" [ref=e376]:
+                      - cell "MDX" [ref=e377]:
+                        - link "MDX" [ref=e378] [cursor=pointer]:
+                          - /url: https://mdxjs.com
+                      - cell "Markdown + JSX" [ref=e379]
+                    - row "Waline 评论系统" [ref=e380]:
+                      - cell "Waline" [ref=e381]:
+                        - link "Waline" [ref=e382] [cursor=pointer]:
+                          - /url: https://waline.js.org
+                      - cell "评论系统" [ref=e383]
+                - generic [ref=e384]:
+                  - heading "快速开始" [level=2] [ref=e385]
+                  - 'link "Permalink: 快速开始" [ref=e386] [cursor=pointer]':
+                    - /url: "#快速开始"
+                    - img [ref=e387]
+                - generic [ref=e389]:
+                  - heading "环境要求" [level=3] [ref=e390]
+                  - 'link "Permalink: 环境要求" [ref=e391] [cursor=pointer]':
+                    - /url: "#环境要求"
+                    - img [ref=e392]
+                - list [ref=e394]:
+                  - listitem [ref=e395]:
+                    - link "Bun" [ref=e396] [cursor=pointer]:
+                      - /url: https://bun.sh
+                    - text: （推荐）或 Node.js 18+
+                - generic [ref=e397]:
+                  - heading "安装" [level=3] [ref=e398]
+                  - 'link "Permalink: 安装" [ref=e399] [cursor=pointer]':
+                    - /url: "#安装"
+                    - img [ref=e400]
+                - generic [ref=e402]:
+                  - generic [ref=e403]: git clone <your-repo-url> my-blog cd my-blog bun install
+                  - button "Copy code to clipboard" [ref=e405] [cursor=pointer]:
+                    - img [ref=e406]
+                - generic [ref=e409]:
+                  - heading "本地开发" [level=3] [ref=e410]
+                  - 'link "Permalink: 本地开发" [ref=e411] [cursor=pointer]':
+                    - /url: "#本地开发"
+                    - img [ref=e412]
+                - generic [ref=e414]:
+                  - generic [ref=e415]: bun dev
+                  - button "Copy code to clipboard" [ref=e417] [cursor=pointer]:
+                    - img [ref=e418]
+                - paragraph [ref=e421]:
+                  - text: 打开
+                  - link "http://localhost:4321" [ref=e422] [cursor=pointer]:
+                    - /url: http://localhost:4321
+                  - text: ，支持热重载。
+                - generic [ref=e423]:
+                  - heading "构建" [level=3] [ref=e424]
+                  - 'link "Permalink: 构建" [ref=e425] [cursor=pointer]':
+                    - /url: "#构建"
+                    - img [ref=e426]
+                - generic [ref=e428]:
+                  - generic [ref=e429]: bun run build
+                  - button "Copy code to clipboard" [ref=e431] [cursor=pointer]:
+                    - img [ref=e432]
+                - paragraph [ref=e435]:
+                  - text: 输出在
+                  - code [ref=e436]: dist/
+                  - text: 目录。
+                - generic [ref=e437]:
+                  - heading "预览生产构建" [level=3] [ref=e438]
+                  - 'link "Permalink: 预览生产构建" [ref=e439] [cursor=pointer]':
+                    - /url: "#预览生产构建"
+                    - img [ref=e440]
+                - generic [ref=e442]:
+                  - generic [ref=e443]: bun preview
+                  - button "Copy code to clipboard" [ref=e445] [cursor=pointer]:
+                    - img [ref=e446]
+                - generic [ref=e449]:
+                  - heading "配置" [level=2] [ref=e450]
+                  - 'link "Permalink: 配置" [ref=e451] [cursor=pointer]':
+                    - /url: "#配置"
+                    - img [ref=e452]
+                - paragraph [ref=e454]:
+                  - text: 编辑
+                  - code [ref=e455]: src/consts.ts
+                  - text: ：
+                - generic [ref=e456]:
+                  - generic [ref=e457]: "export const SITE_TITLE = 'Sify Blog'; export const SITE_DESCRIPTION = '一个基于 Astro 的现代化博客主题'; export const SITE_AUTHOR = 'santisify'; export const SITE_URL = 'https://example.com'; export const SITE_AVATAR = '/favicon.svg'; export const SITE_COVER = '/images/cover.jpg'; export const PAGE_SIZE = 10; export const NAV_ITEMS = [ { label: '首页', href: '/' }, { label: '周刊', href: '/weekly' }, { label: '文章', href: '/archives' }, { label: '友链', href: '/friends' }, { label: '关于', href: '/about' }, ]; export const SOCIAL_LINKS = [ { name: 'GitHub', href: 'https://github.com/yourname', icon: 'github' }, { name: 'RSS', href: '/rss.xml', icon: 'rss' }, ];"
+                  - button "Copy code to clipboard" [ref=e459] [cursor=pointer]:
+                    - img [ref=e460]
+                - generic [ref=e463]:
+                  - heading "自定义主题色" [level=3] [ref=e464]
+                  - 'link "Permalink: 自定义主题色" [ref=e465] [cursor=pointer]':
+                    - /url: "#自定义主题色"
+                    - img [ref=e466]
+                - paragraph [ref=e468]:
+                  - text: 编辑
+                  - code [ref=e469]: src/styles/global.css
+                  - text: ：
+                - generic [ref=e470]:
+                  - generic [ref=e471]:
+                    - text: "@theme { --color-primary:"
+                    - generic [ref=e472]: "#e9536a"
+                    - text: "; --color-bg-light:"
+                    - generic [ref=e473]: "#f5f5f5"
+                    - text: "; --color-bg-dark:"
+                    - generic [ref=e474]: "#1a1a2e"
+                    - text: "; --color-card-light:"
+                    - generic [ref=e475]: "#ffffff"
+                    - text: "; --color-card-dark:"
+                    - generic [ref=e476]: "#1e2a45"
+                    - text: "; }"
+                  - button "Copy code to clipboard" [ref=e478] [cursor=pointer]:
+                    - img [ref=e479]
+                - generic [ref=e482]:
+                  - heading "自定义字体" [level=3] [ref=e483]
+                  - 'link "Permalink: 自定义字体" [ref=e484] [cursor=pointer]':
+                    - /url: "#自定义字体"
+                    - img [ref=e485]
+                - generic [ref=e487]:
+                  - generic [ref=e488]: "--font-family-sans: 'Inter', 'Noto Sans SC', sans-serif; --font-family-mono: 'JetBrains Mono', 'Fira Code', monospace;"
+                  - button "Copy code to clipboard" [ref=e490] [cursor=pointer]:
+                    - img [ref=e491]
+                - generic [ref=e494]:
+                  - heading "编写文章" [level=2] [ref=e495]
+                  - 'link "Permalink: 编写文章" [ref=e496] [cursor=pointer]':
+                    - /url: "#编写文章"
+                    - img [ref=e497]
+                - paragraph [ref=e499]:
+                  - text: 在
+                  - code [ref=e500]: src/content/blog/
+                  - text: 下创建
+                  - code [ref=e501]: .md
+                  - text: 或
+                  - code [ref=e502]: .mdx
+                  - text: 文件。
+                - generic [ref=e503]:
+                  - heading "Frontmatter" [level=3] [ref=e504]
+                  - 'link "Permalink: Frontmatter" [ref=e505] [cursor=pointer]':
+                    - /url: "#frontmatter"
+                    - img [ref=e506]
+                - generic [ref=e508]:
+                  - generic [ref=e509]:
+                    - text: "--- title: 文章标题 description: 文章描述 date: 2024-06-01 updated: 2024-06-15"
+                    - generic [ref=e510]: "# 可选，更新日期"
+                    - text: "tags: [标签1, 标签2] category: 分类 cover: ./images/cover.webp"
+                    - generic [ref=e511]: "# 远程 URL 或本地相对路径"
+                    - text: "pinned: false"
+                    - generic [ref=e512]: "# 是否置顶"
+                    - text: "draft: false"
+                    - generic [ref=e513]: "# 草稿不入 RSS"
+                    - text: "---"
+                  - button "Copy code to clipboard" [ref=e515] [cursor=pointer]:
+                    - img [ref=e516]
+                - generic [ref=e519]:
+                  - heading "目录结构" [level=3] [ref=e520]
+                  - 'link "Permalink: 目录结构" [ref=e521] [cursor=pointer]':
+                    - /url: "#目录结构"
+                    - img [ref=e522]
+                - paragraph [ref=e524]: 支持两种方式：
+                - generic [ref=e525]:
+                  - code [ref=e527]: "src/content/blog/ ├── my-post.md # 单文件（slug: my-post） └── another-post/ ├── index.md # 目录形式（slug: another-post） └── cover.webp # 本地图片"
+                  - button "Copy code to clipboard" [ref=e529] [cursor=pointer]:
+                    - img [ref=e530]
+                - generic [ref=e533]:
+                  - heading "周刊" [level=3] [ref=e534]
+                  - 'link "Permalink: 周刊" [ref=e535] [cursor=pointer]':
+                    - /url: "#周刊"
+                    - img [ref=e536]
+                - paragraph [ref=e538]:
+                  - text: 在
+                  - code [ref=e539]: src/content/weekly/
+                  - text: 下创建文章，额外需要
+                  - code [ref=e540]: issue
+                  - text: 字段：
+                - generic [ref=e541]:
+                  - generic [ref=e542]:
+                    - text: "--- title: 周刊"
+                    - generic [ref=e543]: "#1"
+                    - text: "date: 2024-06-02 tags: [前端] issue: 1 cover: https://example.com/cover.jpg ---"
+                  - button "Copy code to clipboard" [ref=e545] [cursor=pointer]:
+                    - img [ref=e546]
+                - generic [ref=e549]:
+                  - heading "MDX 与组件" [level=2] [ref=e550]
+                  - 'link "Permalink: MDX 与组件" [ref=e551] [cursor=pointer]':
+                    - /url: "#mdx-与组件"
+                    - img [ref=e552]
+                - paragraph [ref=e554]: 在 MDX 文件中可以 import 并使用自定义 Astro 组件：
+                - generic [ref=e555]:
+                  - generic [ref=e556]:
+                    - text: "--- title: MDX 示例 date: 2024-06-01 --- import LinkCard from"
+                    - generic [ref=e557]: "'../../../components/LinkCard.astro'"
+                    - text: ; <LinkCard url=
+                    - generic [ref=e558]: "\"https://astro.build\""
+                    - text: title=
+                    - generic [ref=e559]: "\"Astro 官方文档\""
+                    - text: description=
+                    - generic [ref=e560]: "\"适合内容型网站的全能 web 框架\""
+                    - text: />
+                  - button "Copy code to clipboard" [ref=e562] [cursor=pointer]:
+                    - img [ref=e563]
+                - paragraph [ref=e566]: 内置组件：
+                - list [ref=e567]:
+                  - listitem [ref=e568]:
+                    - code [ref=e569]: LinkCard
+                    - text: — 外链卡片（
+                    - code [ref=e570]: src/components/LinkCard.astro
+                    - text: ）
+                - paragraph [ref=e571]: 创建新组件：
+                - list [ref=e572]:
+                  - listitem [ref=e573]:
+                    - text: 在
+                    - code [ref=e574]: src/components/
+                    - text: 下创建
+                    - code [ref=e575]: .astro
+                    - text: 文件
+                  - listitem [ref=e576]: 在 MDX 文件中 import 使用
+                - generic [ref=e577]:
+                  - heading "数学公式" [level=2] [ref=e578]
+                  - 'link "Permalink: 数学公式" [ref=e579] [cursor=pointer]':
+                    - /url: "#数学公式"
+                    - img [ref=e580]
+                - paragraph [ref=e582]:
+                  - text: KaTeX 已预配置。在 Markdown 中直接使用
+                  - code [ref=e583]: $...$
+                  - text: 或
+                  - code [ref=e584]: $$...$$
+                  - text: ：
+                - generic [ref=e585]:
+                  - generic [ref=e586]:
+                    - text: 行内公式：$E = mc^2$ 块级公式： $$
+                    - text: "\\int_{-\\infty}^{\\infty} e^{-x^2} dx = \\sqrt{\\pi}"
+                    - text: $$
+                  - button "Copy code to clipboard" [ref=e588] [cursor=pointer]:
+                    - img [ref=e589]
+                - generic [ref=e592]:
+                  - heading "评论系统" [level=2] [ref=e593]
+                  - 'link "Permalink: 评论系统" [ref=e594] [cursor=pointer]':
+                    - /url: "#评论系统"
+                    - img [ref=e595]
+                - paragraph [ref=e597]: 配置 Waline 评论服务器：
+                - paragraph [ref=e598]:
+                  - text: 编辑
+                  - code [ref=e599]: src/components/waline/Comment.astro
+                  - text: ，修改
+                  - code [ref=e600]: serverURL
+                  - text: ：
+                - generic [ref=e601]:
+                  - generic [ref=e602]: "walineInit({ el: '#waline', serverURL: 'https://your-waline-server.com', lang: 'zh-CN', // ... });"
+                  - button "Copy code to clipboard" [ref=e604] [cursor=pointer]:
+                    - img [ref=e605]
+                - generic [ref=e608]:
+                  - heading "友链" [level=2] [ref=e609]
+                  - 'link "Permalink: 友链" [ref=e610] [cursor=pointer]':
+                    - /url: "#友链"
+                    - img [ref=e611]
+                - paragraph [ref=e613]:
+                  - text: 编辑
+                  - code [ref=e614]: public/links.json
+                  - text: 添加好友链接：
+                - generic [ref=e615]:
+                  - generic [ref=e616]:
+                    - text: "{ \"friends\": [ { \"id_name\":"
+                    - generic [ref=e617]: "\"cf-links\""
+                    - text: ", \"desc\":"
+                    - generic [ref=e618]: "\"好友链接\""
+                    - text: ", \"link_list\": [ { \"name\":"
+                    - generic [ref=e619]: "\"Friend's Blog\""
+                    - text: ", \"link\":"
+                    - generic [ref=e620]: "\"https://friend.example.com\""
+                    - text: ", \"avatar\":"
+                    - generic [ref=e621]: "\"https://friend.example.com/avatar.jpg\""
+                    - text: ", \"intro\":"
+                    - generic [ref=e622]: "\"个人简介\""
+                    - text: "} ] } ] }"
+                  - button "Copy code to clipboard" [ref=e624] [cursor=pointer]:
+                    - img [ref=e625]
+                - generic [ref=e628]:
+                  - heading "部署" [level=2] [ref=e629]
+                  - 'link "Permalink: 部署" [ref=e630] [cursor=pointer]':
+                    - /url: "#部署"
+                    - img [ref=e631]
+                - generic [ref=e633]:
+                  - heading "Vercel" [level=3] [ref=e634]
+                  - 'link "Permalink: Vercel" [ref=e635] [cursor=pointer]':
+                    - /url: "#vercel"
+                    - img [ref=e636]
+                - paragraph [ref=e638]:
+                  - link "Deploy with Vercel" [ref=e639] [cursor=pointer]:
+                    - /url: https://vercel.com/new
+                    - img "Deploy with Vercel" [ref=e640]
+                - paragraph [ref=e641]: 一键部署，无需额外配置。
+                - generic [ref=e642]:
+                  - heading "Cloudflare Pages" [level=3] [ref=e643]
+                  - 'link "Permalink: Cloudflare Pages" [ref=e644] [cursor=pointer]':
+                    - /url: "#cloudflare-pages"
+                    - img [ref=e645]
+                - table [ref=e648]:
+                  - rowgroup [ref=e649]:
+                    - row "配置项 值" [ref=e650]:
+                      - columnheader "配置项" [ref=e651]
+                      - columnheader "值" [ref=e652]
+                  - rowgroup [ref=e653]:
+                    - row "构建命令 bun run build" [ref=e654]:
+                      - cell "构建命令" [ref=e655]
+                      - cell "bun run build" [ref=e656]:
+                        - code [ref=e657]: bun run build
+                    - row "输出目录 dist" [ref=e658]:
+                      - cell "输出目录" [ref=e659]
+                      - cell "dist" [ref=e660]:
+                        - code [ref=e661]: dist
+                - generic [ref=e662]:
+                  - heading "其他静态托管" [level=3] [ref=e663]
+                  - 'link "Permalink: 其他静态托管" [ref=e664] [cursor=pointer]':
+                    - /url: "#其他静态托管"
+                    - img [ref=e665]
+                - paragraph [ref=e667]:
+                  - text: 构建后直接将
+                  - code [ref=e668]: dist/
+                  - text: 目录内容上传到任意静态文件服务器。
+                - generic [ref=e669]:
+                  - heading "部署前检查" [level=3] [ref=e670]
+                  - 'link "Permalink: 部署前检查" [ref=e671] [cursor=pointer]':
+                    - /url: "#部署前检查"
+                    - img [ref=e672]
+                - generic [ref=e674]:
+                  - generic [ref=e675]:
+                    - generic [ref=e676]: "# 构建"
+                    - text: bun run build
+                    - generic [ref=e677]: "# 预览（可选）"
+                    - text: bun preview
+                  - button "Copy code to clipboard" [ref=e679] [cursor=pointer]:
+                    - img [ref=e680]
+                - paragraph [ref=e683]: 确保以下文件存在：
+                - list [ref=e684]:
+                  - listitem [ref=e685]:
+                    - code [ref=e686]: dist/index.html
+                  - listitem [ref=e687]:
+                    - code [ref=e688]: dist/rss.xml
+                  - listitem [ref=e689]:
+                    - code [ref=e690]: dist/search-index.json
+                  - listitem [ref=e691]:
+                    - code [ref=e692]: dist/favicon.svg
+                - generic [ref=e693]:
+                  - heading "目录结构" [level=2] [ref=e694]
+                  - 'link "Permalink: 目录结构" [ref=e695] [cursor=pointer]':
+                    - /url: "#目录结构-1"
+                    - img [ref=e696]
+                - generic [ref=e698]:
+                  - code [ref=e700]: "astro-theme-sify/ ├── src/ │ ├── components/ # Astro 组件 │ │ └── waline/ # Waline 评论组件 │ ├── content/ │ │ ├── blog/ # 博客文章 │ │ └── weekly/ # 周刊文章 │ ├── layouts/ # 布局组件 │ ├── pages/ # 路由页面 │ └── styles/ # 全局样式 ├── public/ # 静态资源 │ └── links.json # 友链数据 ├── astro.config.ts # Astro 配置 ├── src/consts.ts # 站点配置 ├── src/content.config.ts # 内容集合 Schema └── package.json"
+                  - button "Copy code to clipboard" [ref=e702] [cursor=pointer]:
+                    - img [ref=e703]
+                - generic [ref=e706]:
+                  - heading "License" [level=2] [ref=e707]
+                  - 'link "Permalink: License" [ref=e708] [cursor=pointer]':
+                    - /url: "#license"
+                    - img [ref=e709]
+                - paragraph [ref=e711]: MIT
+        - generic [ref=e715]:
+          - generic [ref=e718]:
+            - heading "About" [level=2] [ref=e719]
+            - paragraph [ref=e720]: 一个基于 Astro 的现代化博客主题
+            - generic [ref=e721]:
+              - img [ref=e722]
+              - link "astro-theme-sify-demo.vercel.app" [ref=e725] [cursor=pointer]:
+                - /url: https://astro-theme-sify-demo.vercel.app
+            - heading "Resources" [level=3] [ref=e726]
+            - link "Readme" [ref=e728] [cursor=pointer]:
+              - /url: "#readme-ov-file"
+              - img [ref=e729]
+              - text: Readme
+            - link "Activity" [ref=e732] [cursor=pointer]:
+              - /url: /santisify/astro-theme-sify/activity
+              - img [ref=e733]
+              - text: Activity
+            - heading "Stars" [level=3] [ref=e735]
+            - link "4 stars" [ref=e737] [cursor=pointer]:
+              - /url: /santisify/astro-theme-sify/stargazers
+              - img [ref=e738]
+              - strong [ref=e740]: "4"
+              - text: stars
+            - heading "Watchers" [level=3] [ref=e741]
+            - link "0 watching" [ref=e743] [cursor=pointer]:
+              - /url: /santisify/astro-theme-sify/watchers
+              - img [ref=e744]
+              - strong [ref=e746]: "0"
+              - text: watching
+            - heading "Forks" [level=3] [ref=e747]
+            - link "1 fork" [ref=e749] [cursor=pointer]:
+              - /url: /santisify/astro-theme-sify/forks
+              - img [ref=e750]
+              - strong [ref=e752]: "1"
+              - text: fork
+            - link "Report repository" [ref=e754] [cursor=pointer]:
+              - /url: /contact/report-content?content_url=https%3A%2F%2Fgithub.com%2Fsantisify%2Fastro-theme-sify&report=santisify+%28user%29
+          - generic [ref=e756]:
+            - heading "Releases" [level=2] [ref=e757]:
+              - link "Releases" [ref=e758] [cursor=pointer]:
+                - /url: /santisify/astro-theme-sify/releases
+            - generic [ref=e759]: No releases published
+          - generic [ref=e761]:
+            - heading "Packages" [level=2] [ref=e762]:
+              - link "Packages" [ref=e763] [cursor=pointer]:
+                - /url: /users/santisify/packages?repo_name=astro-theme-sify
+            - generic [ref=e764]: No packages published
+          - generic [ref=e766]:
+            - heading "Contributors 1" [level=2] [ref=e767]:
+              - link "Contributors 1" [ref=e768] [cursor=pointer]:
+                - /url: /santisify/astro-theme-sify/graphs/contributors
+                - text: Contributors
+                - generic "1" [ref=e769]
+            - list [ref=e770]:
+              - listitem [ref=e771]:
+                - link "@santisify" [ref=e772] [cursor=pointer]:
+                  - /url: https://github.com/santisify
+                  - img "@santisify" [ref=e773]
+                - link "santisify santisify" [ref=e775] [cursor=pointer]:
+                  - /url: https://github.com/santisify
+                  - strong [ref=e776]: santisify
+                  - text: santisify
+          - generic [ref=e778]:
+            - heading "Languages" [level=2] [ref=e779]
+            - list [ref=e787]:
+              - listitem [ref=e788]:
+                - link "Astro 80.8%" [ref=e789] [cursor=pointer]:
+                  - /url: /santisify/astro-theme-sify/search?l=astro
+                  - img [ref=e790]
+                  - generic [ref=e792]: Astro
+                  - generic [ref=e793]: 80.8%
+              - listitem [ref=e794]:
+                - link "TypeScript 6.7%" [ref=e795] [cursor=pointer]:
+                  - /url: /santisify/astro-theme-sify/search?l=typescript
+                  - img [ref=e796]
+                  - generic [ref=e798]: TypeScript
+                  - generic [ref=e799]: 6.7%
+              - listitem [ref=e800]:
+                - link "XSLT 6.1%" [ref=e801] [cursor=pointer]:
+                  - /url: /santisify/astro-theme-sify/search?l=xslt
+                  - img [ref=e802]
+                  - generic [ref=e804]: XSLT
+                  - generic [ref=e805]: 6.1%
+              - listitem [ref=e806]:
+                - link "CSS 4.4%" [ref=e807] [cursor=pointer]:
+                  - /url: /santisify/astro-theme-sify/search?l=css
+                  - img [ref=e808]
+                  - generic [ref=e810]: CSS
+                  - generic [ref=e811]: 4.4%
+              - listitem [ref=e812]:
+                - link "MDX 2.0%" [ref=e813] [cursor=pointer]:
+                  - /url: /santisify/astro-theme-sify/search?l=mdx
+                  - img [ref=e814]
+                  - generic [ref=e816]: MDX
+                  - generic [ref=e817]: 2.0%
+  - contentinfo [ref=e819]:
+    - heading "Footer" [level=2] [ref=e820]
+    - generic [ref=e821]:
+      - generic [ref=e822]:
+        - link "GitHub Homepage" [ref=e823] [cursor=pointer]:
+          - /url: https://github.com
+          - img [ref=e824]
+        - generic [ref=e826]: © 2026 GitHub, Inc.
+      - navigation "Footer" [ref=e827]:
+        - heading "Footer navigation" [level=3] [ref=e828]
+        - list "Footer navigation" [ref=e829]:
+          - listitem [ref=e830]:
+            - link "Terms" [ref=e831] [cursor=pointer]:
+              - /url: https://docs.github.com/site-policy/github-terms/github-terms-of-service
+          - listitem [ref=e832]:
+            - link "Privacy" [ref=e833] [cursor=pointer]:
+              - /url: https://docs.github.com/site-policy/privacy-policies/github-privacy-statement
+          - listitem [ref=e834]:
+            - link "Security" [ref=e835] [cursor=pointer]:
+              - /url: https://github.com/security
+          - listitem [ref=e836]:
+            - link "Status" [ref=e837] [cursor=pointer]:
+              - /url: https://www.githubstatus.com/
+          - listitem [ref=e838]:
+            - link "Community" [ref=e839] [cursor=pointer]:
+              - /url: https://github.community/
+          - listitem [ref=e840]:
+            - link "Docs" [ref=e841] [cursor=pointer]:
+              - /url: https://docs.github.com/
+          - listitem [ref=e842]:
+            - link "Contact" [ref=e843] [cursor=pointer]:
+              - /url: https://support.github.com?tags=dotcom-footer
+          - listitem [ref=e844]:
+            - button "Manage cookies" [ref=e846] [cursor=pointer]
+          - listitem [ref=e847]:
+            - button "Do not share my personal information" [ref=e849] [cursor=pointer]

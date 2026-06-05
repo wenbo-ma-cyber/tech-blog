@@ -1,0 +1,333 @@
+- generic [active] [ref=e1]:
+  - link "Skip to content" [ref=e2] [cursor=pointer]:
+    - /url: "#main"
+  - banner [ref=e4]:
+    - navigation "Primary" [ref=e5]:
+      - navigation [ref=e6]:
+        - link "Astro Logo" [ref=e7] [cursor=pointer]:
+          - /url: /
+          - generic [ref=e8]: Astro Logo
+          - img [ref=e9]
+        - generic [ref=e17]:
+          - link "Documentation" [ref=e18] [cursor=pointer]:
+            - /url: https://docs.astro.build
+          - link "Blog" [ref=e19] [cursor=pointer]:
+            - /url: /blog/
+          - group [ref=e21]:
+            - generic "Resources" [ref=e22] [cursor=pointer]:
+              - text: Resources
+              - img [ref=e23]
+          - group [ref=e26]:
+            - generic "Community" [ref=e27] [cursor=pointer]:
+              - text: Community
+              - img [ref=e28]
+          - group [ref=e31]:
+            - generic "Enterprise" [ref=e32] [cursor=pointer]:
+              - text: Enterprise
+              - img [ref=e33]
+        - link "Go to Astro's GitHub repo" [ref=e37] [cursor=pointer]:
+          - /url: https://github.com/withastro/astro
+          - generic [ref=e38]: Go to Astro's GitHub repo
+          - img [ref=e39]
+  - main [ref=e41]:
+    - generic [ref=e42]:
+      - heading "Jumpstart your next project with a theme" [level=1] [ref=e46]
+      - generic [ref=e48]:
+        - generic [ref=e49]:
+          - heading "Featured themes" [level=2] [ref=e50]
+          - paragraph [ref=e51]: Professional themes designed and developed by our sponsors
+        - generic [ref=e52]:
+          - article "Upstart – SaaS & Startups Theme" [ref=e53]:
+            - link "Upstart – SaaS & Startups Theme a multilingual, GDPR-compliant Astro business theme built for saas, marketing, startup landing pages, and product launches. Designed with SEO optimization, fast performance, and pre-built layouts. Getastrothemes Paid" [ref=e54] [cursor=pointer]:
+              - /url: /themes/details/upstart-trendy-and-modern-theme-for-saas-startups/
+              - generic [ref=e55]:
+                - generic [ref=e56]:
+                  - heading "Upstart – SaaS & Startups Theme" [level=3] [ref=e57]
+                  - paragraph [ref=e58]: a multilingual, GDPR-compliant Astro business theme built for saas, marketing, startup landing pages, and product launches. Designed with SEO optimization, fast performance, and pre-built layouts.
+                - generic [ref=e59]:
+                  - generic [ref=e61]: Getastrothemes
+                  - paragraph [ref=e62]: Paid
+          - article "Fortify Astro" [ref=e63]:
+            - link "Fortify Astro A modern theme designed for SaaS and security-focused startups. Updated for Astro v6! 🚀 Themefisher Paid" [ref=e64] [cursor=pointer]:
+              - /url: /themes/details/fortify-astro/
+              - generic [ref=e65]:
+                - generic [ref=e66]:
+                  - heading "Fortify Astro" [level=3] [ref=e67]
+                  - paragraph [ref=e68]: A modern theme designed for SaaS and security-focused startups. Updated for Astro v6! 🚀
+                - generic [ref=e69]:
+                  - generic [ref=e71]: Themefisher
+                  - paragraph [ref=e72]: Paid
+          - article "AstroVault" [ref=e73]:
+            - link "AstroVault A growing collection of 33+ professionally designed Astro templates spanning SaaS, travel, real estate, nonprofits, law, medical, and more. HasThemes Paid" [ref=e74] [cursor=pointer]:
+              - /url: /themes/details/astrovault/
+              - generic [ref=e75]:
+                - generic [ref=e76]:
+                  - heading "AstroVault" [level=3] [ref=e77]
+                  - paragraph [ref=e78]: A growing collection of 33+ professionally designed Astro templates spanning SaaS, travel, real estate, nonprofits, law, medical, and more.
+                - generic [ref=e79]:
+                  - generic [ref=e81]: HasThemes
+                  - paragraph [ref=e82]: Paid
+          - article "Lumio — Astro Theme for Agencies, IT Companies & Consulting Firms" [ref=e83]:
+            - link "Lumio — Astro Theme for Agencies, IT Companies & Consulting Firms A complete Astro v6 + Tailwind CSS v4 theme for service businesses — 3 home demos, 15+ pages, multilingual, SEO-ready, and built to convert. Getastrothemes Paid" [ref=e84] [cursor=pointer]:
+              - /url: /themes/details/lumio-astro-theme-for-agencies-it-companies-consulting-firms/
+              - generic [ref=e85]:
+                - generic [ref=e86]:
+                  - heading "Lumio — Astro Theme for Agencies, IT Companies & Consulting Firms" [level=3] [ref=e87]
+                  - paragraph [ref=e88]: A complete Astro v6 + Tailwind CSS v4 theme for service businesses — 3 home demos, 15+ pages, multilingual, SEO-ready, and built to convert.
+                - generic [ref=e89]:
+                  - generic [ref=e91]: Getastrothemes
+                  - paragraph [ref=e92]: Paid
+          - article "Getastrothemes ~ All Access Pass" [ref=e93]:
+            - link "Getastrothemes ~ All Access Pass 09+ Production Ready Astro Themes with Lifetime License Getastrothemes Paid" [ref=e94] [cursor=pointer]:
+              - /url: /themes/details/astro-themes-all-access-pass/
+              - generic [ref=e95]:
+                - generic [ref=e96]:
+                  - heading "Getastrothemes ~ All Access Pass" [level=3] [ref=e97]
+                  - paragraph [ref=e98]: 09+ Production Ready Astro Themes with Lifetime License
+                - generic [ref=e99]:
+                  - generic [ref=e101]: Getastrothemes
+                  - paragraph [ref=e102]: Paid
+          - article "Astro Themes All-Access Pass" [ref=e103]:
+            - link "Astro Themes All-Access Pass Get 40+ production-ready premium Astro themes bundle. All themes updated for Astro v6 🚀 Themefisher Paid" [ref=e104] [cursor=pointer]:
+              - /url: /themes/details/themefisher-astro-bundle/
+              - generic [ref=e105]:
+                - generic [ref=e106]:
+                  - heading "Astro Themes All-Access Pass" [level=3] [ref=e107]
+                  - paragraph [ref=e108]: Get 40+ production-ready premium Astro themes bundle. All themes updated for Astro v6 🚀
+                - generic [ref=e109]:
+                  - generic [ref=e111]: Themefisher
+                  - paragraph [ref=e112]: Paid
+          - article "Toki" [ref=e113]:
+            - link "Toki A standout agency template with striking design, blazing speed, built for modern agencies and creatives oxygenna-themes Paid" [ref=e114] [cursor=pointer]:
+              - /url: /themes/details/toki/
+              - generic [ref=e115]:
+                - generic [ref=e116]:
+                  - heading "Toki" [level=3] [ref=e117]
+                  - paragraph [ref=e118]: A standout agency template with striking design, blazing speed, built for modern agencies and creatives
+                - generic [ref=e119]:
+                  - generic [ref=e121]: oxygenna-themes
+                  - paragraph [ref=e122]: Paid
+          - article "Shadcnblocks Astro Themes All Access" [ref=e123]:
+            - link "Shadcnblocks Astro Themes All Access 14 Templates & 1200 block components built with Astro 6, shadcn/ui & Tailwind. Rob Austin Paid" [ref=e124] [cursor=pointer]:
+              - /url: /themes/details/shadcnblocks-astro-themes-bundle/
+              - generic [ref=e125]:
+                - generic [ref=e126]:
+                  - heading "Shadcnblocks Astro Themes All Access" [level=3] [ref=e127]
+                  - paragraph [ref=e128]: 14 Templates & 1200 block components built with Astro 6, shadcn/ui & Tailwind.
+                - generic [ref=e129]:
+                  - generic [ref=e131]: Rob Austin
+                  - paragraph [ref=e132]: Paid
+          - article "Cosmic Themes All Access" [ref=e133]:
+            - link "Cosmic Themes All Access Astro V6 Updated! Exclusive 40% Savings! - All current and future production-ready templates. Powerful i18n capabilities, CMS integration, animations, SEO, and more. Cosmic Themes Paid" [ref=e134] [cursor=pointer]:
+              - /url: /themes/details/cosmic-themes-all-access/
+              - generic [ref=e135]:
+                - generic [ref=e136]:
+                  - heading "Cosmic Themes All Access" [level=3] [ref=e137]
+                  - paragraph [ref=e138]: Astro V6 Updated! Exclusive 40% Savings! - All current and future production-ready templates. Powerful i18n capabilities, CMS integration, animations, SEO, and more.
+                - generic [ref=e139]:
+                  - generic [ref=e141]: Cosmic Themes
+                  - paragraph [ref=e142]: Paid
+          - article "Zarex - SaaS Website Template" [ref=e143]:
+            - link "Zarex - SaaS Website Template Ship your SaaS site in days. 59 pre-built sections, smooth animations, a complete blog, and pricing pages included. Just add your content. HasThemes Paid" [ref=e144] [cursor=pointer]:
+              - /url: /themes/details/zarex-saas-website-template/
+              - generic [ref=e145]:
+                - generic [ref=e146]:
+                  - heading "Zarex - SaaS Website Template" [level=3] [ref=e147]
+                  - paragraph [ref=e148]: Ship your SaaS site in days. 59 pre-built sections, smooth animations, a complete blog, and pricing pages included. Just add your content.
+                - generic [ref=e149]:
+                  - generic [ref=e151]: HasThemes
+                  - paragraph [ref=e152]: Paid
+          - article "Lexington Themes Full Access" [ref=e153]:
+            - link "Lexington Themes Full Access Updated for Astro v6! — Lifetime access to 89 Astro V6 & Tailwind CSS themes with Sanity CMS variants. Unlimited projects for just $99. Lexington Themes Paid" [ref=e154] [cursor=pointer]:
+              - /url: /themes/details/lexington-themes-bundle/
+              - generic [ref=e155]:
+                - generic [ref=e156]:
+                  - heading "Lexington Themes Full Access" [level=3] [ref=e157]
+                  - paragraph [ref=e158]: Updated for Astro v6! — Lifetime access to 89 Astro V6 & Tailwind CSS themes with Sanity CMS variants. Unlimited projects for just $99.
+                - generic [ref=e159]:
+                  - generic [ref=e161]: Lexington Themes
+                  - paragraph [ref=e162]: Paid
+        - link "Discover more themes" [ref=e164] [cursor=pointer]:
+          - /url: /themes/1/
+      - generic [ref=e166]:
+        - generic [ref=e167]:
+          - heading "Find the theme for you" [level=2] [ref=e168]
+          - paragraph [ref=e169]: Launch your next site at light speed with our catalog of free and premium Astro themes
+        - generic [ref=e170]:
+          - generic [ref=e171]:
+            - generic [ref=e172]:
+              - heading "Blogs" [level=3] [ref=e173]:
+                - link "Blogs" [ref=e174] [cursor=pointer]:
+                  - /url: /themes/1/?search=&categories%5B%5D=blog
+              - paragraph [ref=e175]: Whether you want sleek minimalism or bold colors, find the blog template for you.
+            - paragraph [ref=e180]:
+              - generic [ref=e181]: Browse blog themes
+              - img [ref=e182]
+          - generic [ref=e184]:
+            - generic [ref=e185]:
+              - heading "E-commerce" [level=3] [ref=e186]:
+                - link "E-commerce" [ref=e187] [cursor=pointer]:
+                  - /url: /themes/1/?search=&categories%5B%5D=ecommerce
+              - paragraph [ref=e188]: Every second counts. Find an e-commerce template that loads fast and looks great.
+            - paragraph [ref=e193]:
+              - generic [ref=e194]: Browse e-commerce themes
+              - img [ref=e195]
+          - generic [ref=e197]:
+            - generic [ref=e198]:
+              - heading "Landing pages" [level=3] [ref=e199]:
+                - link "Landing pages" [ref=e200] [cursor=pointer]:
+                  - /url: /themes/1/?search=&categories%5B%5D=landing-page
+              - paragraph [ref=e201]: Showcase your product or service with a stylish landing page template.
+            - paragraph [ref=e206]:
+              - generic [ref=e207]: Browse landing page themes
+              - img [ref=e208]
+          - generic [ref=e210]:
+            - generic [ref=e211]:
+              - heading "Portfolio" [level=3] [ref=e212]:
+                - link "Portfolio" [ref=e213] [cursor=pointer]:
+                  - /url: /themes/1/?search=&categories%5B%5D=portfolio
+              - paragraph [ref=e214]: Share your art, coding projects, music, and more with an Astro portfolio theme.
+            - paragraph [ref=e219]:
+              - generic [ref=e220]: Browse portfolio themes
+              - img [ref=e221]
+          - generic [ref=e223]:
+            - generic [ref=e224]:
+              - heading "Documentation" [level=3] [ref=e225]:
+                - link "Documentation" [ref=e226] [cursor=pointer]:
+                  - /url: /themes/1/?search=&categories%5B%5D=docs
+              - paragraph [ref=e227]: Ship your next technical documentation website with an Astro docs theme.
+            - paragraph [ref=e232]:
+              - generic [ref=e233]: Browse docs themes
+              - img [ref=e234]
+          - generic [ref=e236]:
+            - generic [ref=e237]:
+              - heading "...and more!" [level=3] [ref=e238]:
+                - link "...and more!" [ref=e239] [cursor=pointer]:
+                  - /url: /themes/1/
+              - paragraph [ref=e240]: Discover all Astro themes and filter by your favorite technology, from Tailwind to Vue.
+            - paragraph [ref=e245]:
+              - generic [ref=e246]: Browse all themes
+              - img [ref=e247]
+      - generic [ref=e250]:
+        - img [ref=e251]
+        - generic [ref=e253]:
+          - heading "Showcase your themes" [level=2] [ref=e254]
+          - paragraph [ref=e255]: Want to feature your theme on this page? Become a theme sponsor to showcase your premium designs and help support Astro’s open source mission.
+        - link "Become a theme sponsor" [ref=e256] [cursor=pointer]:
+          - /url: https://opencollective.com/astrodotbuild/contribute/theme-sponsor-86430
+  - contentinfo [ref=e257]:
+    - generic [ref=e258]:
+      - navigation "Secondary" [ref=e259]:
+        - generic [ref=e260]:
+          - paragraph [ref=e261]: Let's keep in touch
+          - paragraph [ref=e262]: Enter your email to stay up to date with the latest updates from Astro.
+          - generic [ref=e263]:
+            - generic [ref=e264]: Email
+            - textbox "Email" [ref=e265]:
+              - /placeholder: your@email.com
+            - button "Subscribe to our newsletter" [ref=e266]
+        - generic [ref=e267]:
+          - generic [ref=e268]:
+            - heading "Resources" [level=2] [ref=e269]
+            - list "Resources" [ref=e270]:
+              - listitem [ref=e271]:
+                - link "Docs" [ref=e272] [cursor=pointer]:
+                  - /url: https://docs.astro.build/en/getting-started/
+              - listitem [ref=e273]:
+                - link "Themes" [ref=e274] [cursor=pointer]:
+                  - /url: /themes/
+              - listitem [ref=e275]:
+                - link "Integrations" [ref=e276] [cursor=pointer]:
+                  - /url: /integrations/
+              - listitem [ref=e277]:
+                - link "Site showcase" [ref=e278] [cursor=pointer]:
+                  - /url: /showcase/
+              - listitem [ref=e279]:
+                - link "Starter templates" [ref=e280] [cursor=pointer]:
+                  - /url: https://astro.new/
+          - generic [ref=e281]:
+            - heading "About" [level=2] [ref=e282]
+            - list "About" [ref=e283]:
+              - listitem [ref=e284]:
+                - link "Blog" [ref=e285] [cursor=pointer]:
+                  - /url: /blog/
+              - listitem [ref=e286]:
+                - link "Case studies" [ref=e287] [cursor=pointer]:
+                  - /url: /case-studies/
+              - listitem [ref=e288]:
+                - link "Partner with us" [ref=e289] [cursor=pointer]:
+                  - /url: /partnerships/
+              - listitem [ref=e290]:
+                - link "Press" [ref=e291] [cursor=pointer]:
+                  - /url: /press/
+              - listitem [ref=e292]:
+                - link "Agencies" [ref=e293] [cursor=pointer]:
+                  - /url: /agencies/
+          - generic [ref=e294]:
+            - heading "Community" [level=2] [ref=e295]
+            - list "Community" [ref=e296]:
+              - listitem [ref=e297]:
+                - link "Contributing" [ref=e298] [cursor=pointer]:
+                  - /url: https://github.com/withastro/astro/blob/main/CONTRIBUTING.md
+              - listitem [ref=e299]:
+                - link "Sponsors" [ref=e300] [cursor=pointer]:
+                  - /url: https://opencollective.com/astrodotbuild
+              - listitem [ref=e301]:
+                - link "Wallpapers" [ref=e302] [cursor=pointer]:
+                  - /url: /wallpapers/
+              - listitem [ref=e303]:
+                - link "Swag Shop" [ref=e304] [cursor=pointer]:
+                  - /url: https://shop.astro.build
+          - generic [ref=e305]:
+            - heading "Legal" [level=2] [ref=e306]
+            - list "Legal" [ref=e307]:
+              - listitem [ref=e308]:
+                - link "Telemetry" [ref=e309] [cursor=pointer]:
+                  - /url: /telemetry/
+              - listitem [ref=e310]:
+                - link "Privacy Policy" [ref=e311] [cursor=pointer]:
+                  - /url: /privacy/
+              - listitem [ref=e312]:
+                - link "Terms of Service" [ref=e313] [cursor=pointer]:
+                  - /url: /terms/
+      - separator [ref=e314]
+      - navigation "Legal" [ref=e315]:
+        - generic [ref=e316]:
+          - img [ref=e317]
+          - link "MIT License © 2026" [ref=e319] [cursor=pointer]:
+            - /url: https://github.com/withastro/astro/blob/main/LICENSE
+          - link "Astro Contributors" [ref=e320] [cursor=pointer]:
+            - /url: https://github.com/withastro/astro/graphs/contributors
+        - generic [ref=e321]:
+          - link "Follow Astro on Bluesky" [ref=e322] [cursor=pointer]:
+            - /url: https://bsky.app/profile/astro.build
+            - generic [ref=e323]: Follow Astro on Bluesky
+            - img [ref=e324]
+          - link "Join the Astro community on Discord" [ref=e326] [cursor=pointer]:
+            - /url: /chat
+            - generic [ref=e327]: Join the Astro community on Discord
+            - img [ref=e328]
+          - link "Go to Astro's GitHub repo" [ref=e330] [cursor=pointer]:
+            - /url: https://github.com/withastro/astro
+            - generic [ref=e331]: Go to Astro's GitHub repo
+            - img [ref=e332]
+          - link "Follow Astro on LinkedIn" [ref=e334] [cursor=pointer]:
+            - /url: https://www.linkedin.com/company/withastro
+            - generic [ref=e335]: Follow Astro on LinkedIn
+            - img [ref=e336]
+          - link "Follow Astro on Mastodon" [ref=e338] [cursor=pointer]:
+            - /url: https://m.webtoo.ls/@astro
+            - generic [ref=e339]: Follow Astro on Mastodon
+            - img [ref=e340]
+          - link "Join the official Astro community on Reddit" [ref=e342] [cursor=pointer]:
+            - /url: https://www.reddit.com/r/withastro/
+            - generic [ref=e343]: Join the official Astro community on Reddit
+            - img [ref=e344]
+          - link "Follow Astro on x.com (formerly Twitter)" [ref=e346] [cursor=pointer]:
+            - /url: https://x.com/astrodotbuild
+            - generic [ref=e347]: Follow Astro on x.com (formerly Twitter)
+            - img [ref=e348]
+          - link "Follow Astro on YouTube" [ref=e350] [cursor=pointer]:
+            - /url: https://www.youtube.com/@astrodotbuild
+            - generic [ref=e351]: Follow Astro on YouTube
+            - img [ref=e352]

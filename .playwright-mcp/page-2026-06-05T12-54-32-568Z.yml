@@ -1,0 +1,421 @@
+- generic [active] [ref=e1]:
+  - link "Skip to content" [ref=e2] [cursor=pointer]:
+    - /url: "#main"
+  - banner [ref=e4]:
+    - navigation "Primary" [ref=e5]:
+      - navigation [ref=e6]:
+        - link "Astro Logo" [ref=e7] [cursor=pointer]:
+          - /url: /
+          - generic [ref=e8]: Astro Logo
+          - img [ref=e9]
+        - generic [ref=e17]:
+          - link "Documentation" [ref=e18] [cursor=pointer]:
+            - /url: https://docs.astro.build
+          - link "Blog" [ref=e19] [cursor=pointer]:
+            - /url: /blog/
+          - group [ref=e21]:
+            - generic "Resources" [ref=e22] [cursor=pointer]:
+              - text: Resources
+              - img [ref=e23]
+          - group [ref=e26]:
+            - generic "Community" [ref=e27] [cursor=pointer]:
+              - text: Community
+              - img [ref=e28]
+          - group [ref=e31]:
+            - generic "Enterprise" [ref=e32] [cursor=pointer]:
+              - text: Enterprise
+              - img [ref=e33]
+        - link "Go to Astro's GitHub repo" [ref=e37] [cursor=pointer]:
+          - /url: https://github.com/withastro/astro
+          - generic [ref=e38]: Go to Astro's GitHub repo
+          - img [ref=e39]
+  - main [ref=e41]:
+    - generic [ref=e42]:
+      - generic [ref=e43]:
+        - generic [ref=e44]:
+          - list [ref=e45]:
+            - listitem [ref=e46]
+            - listitem [ref=e47]
+          - generic [ref=e48]:
+            - button "Go to previous image" [ref=e49] [cursor=pointer]:
+              - img [ref=e50]
+              - generic [ref=e52]: Go to previous image
+            - button "Go to next image" [ref=e53] [cursor=pointer]:
+              - img [ref=e54]
+              - generic [ref=e56]: Go to next image
+        - navigation "Image gallery" [ref=e57]:
+          - list [ref=e58]:
+            - listitem [ref=e59]:
+              - link "Preview 1" [ref=e60] [cursor=pointer]:
+                - /url: "#gallery-1"
+                - img "Preview 1" [ref=e61]
+            - listitem [ref=e62]:
+              - link "Preview 2" [ref=e63] [cursor=pointer]:
+                - /url: "#gallery-2"
+                - img "Preview 2" [ref=e64]
+      - generic [ref=e65]:
+        - generic [ref=e66]:
+          - link "Back to themes" [ref=e67] [cursor=pointer]:
+            - /url: /themes/1/
+            - img [ref=e68]
+            - generic [ref=e70]: Back to themes
+          - generic [ref=e71]:
+            - heading "sify" [level=1] [ref=e72]
+            - paragraph [ref=e73]: A modern blog theme based on Astro
+          - separator [ref=e74]
+          - article [ref=e75]:
+            - text: <h1>
+            - strong [ref=e76]: Sify Blog
+            - text: </h1>
+            - paragraph [ref=e77]: 基于 Astro 6 + Tailwind CSS v4 的现代化博客主题，支持亮色/暗色模式、MDX、数学公式、全站搜索、评论系统。
+            - heading "特性" [level=2] [ref=e78]:
+              - strong [ref=e79]: 特性
+            - list [ref=e80]:
+              - listitem [ref=e81]:
+                - strong [ref=e82]: Markdown / MDX
+                - text: — 支持标准 Markdown 和 JSX 内嵌组件
+              - listitem [ref=e83]:
+                - strong [ref=e84]: KaTeX 数学公式
+                - text: — 行内与块级 LaTeX 数学公式渲染
+              - listitem [ref=e85]:
+                - strong [ref=e86]: 代码高亮
+                - text: — Shiki 语法高亮 + 一键复制按钮
+              - listitem [ref=e87]:
+                - strong [ref=e88]: 暗色模式
+                - text: "— 跟随系统偏好 + 手动切换，<code style=\"background-color: rgba(212, 222, 231, 0.098); color: rgb(171, 178, 191);\">localStorage</code> 持久化"
+              - listitem [ref=e89]:
+                - strong [ref=e90]: 全站搜索
+                - text: "— <code style=\"background-color: rgba(212, 222, 231, 0.098); color: rgb(171, 178, 191);\">Ctrl+K</code> 唤出，匹配标题/正文，高亮显示"
+              - listitem [ref=e91]:
+                - strong [ref=e92]: Waline 评论
+                - text: — 开箱即用的评论系统
+              - listitem [ref=e93]:
+                - strong [ref=e94]: 友链页面
+                - text: — 好友链接 + 友链圈文章动态
+              - listitem [ref=e95]:
+                - strong [ref=e96]: 文章封面
+                - text: — 支持远程 URL 和本地图片
+              - listitem [ref=e97]:
+                - strong [ref=e98]: RSS 订阅
+                - text: "— 自动生成 <code style=\"background-color: rgba(212, 222, 231, 0.098); color: rgb(171, 178, 191);\">/rss.xml</code>"
+              - listitem [ref=e99]:
+                - strong [ref=e100]: 响应式设计
+                - text: — 桌面端双栏 + 移动端抽屉侧边栏
+              - listitem [ref=e101]:
+                - strong [ref=e102]: SEO 优化
+                - text: — Open Graph、Twitter Card、Canonical URL
+              - listitem [ref=e103]:
+                - strong [ref=e104]: 侧边栏
+                - text: — 个人信息、分类/标签云、随机推荐
+            - heading "技术栈" [level=2] [ref=e105]:
+              - strong [ref=e106]: 技术栈
+            - paragraph [ref=e107]:
+              - strong [ref=e108]: 技术用途
+              - link "Astro 6" [ref=e109] [cursor=pointer]:
+                - /url: https://astro.build/
+              - text: 静态站点生成
+              - link "Tailwind CSS v4" [ref=e110] [cursor=pointer]:
+                - /url: https://tailwindcss.com/
+              - text: CSS 框架
+              - link "Shiki" [ref=e111] [cursor=pointer]:
+                - /url: https://shiki.style/
+              - text: 代码语法高亮
+              - link "KaTeX" [ref=e112] [cursor=pointer]:
+                - /url: https://katex.org/
+              - text: 数学公式渲染
+              - link "MDX" [ref=e113] [cursor=pointer]:
+                - /url: https://mdxjs.com/
+              - text: Markdown + JSX
+              - link "Waline" [ref=e114] [cursor=pointer]:
+                - /url: https://waline.js.org/
+              - text: 评论系统
+            - heading "快速开始" [level=2] [ref=e115]:
+              - strong [ref=e116]: 快速开始
+            - heading "环境要求" [level=3] [ref=e117]:
+              - strong [ref=e118]: 环境要求
+            - list [ref=e119]:
+              - listitem [ref=e120]:
+                - link "Bun" [ref=e121] [cursor=pointer]:
+                  - /url: https://bun.sh/
+                - text: （推荐）或 Node.js 18+
+            - heading "安装" [level=3] [ref=e122]:
+              - strong [ref=e123]: 安装
+            - generic [ref=e124]: git clone https://github.com/santisify/astro-theme-sify cd astro-theme-sify bun install
+            - heading "本地开发" [level=3] [ref=e125]:
+              - strong [ref=e126]: 本地开发
+            - paragraph [ref=e127]
+            - generic [ref=e128]: bun dev
+            - paragraph [ref=e129]: 打开
+            - paragraph [ref=e130]:
+              - link "http://localhost:4321" [ref=e131] [cursor=pointer]:
+                - /url: http://localhost:4321/
+              - text: ，支持热重载。
+            - heading "构建" [level=3] [ref=e132]:
+              - strong [ref=e133]: 构建
+            - generic [ref=e134]: bun run build
+            - paragraph [ref=e135]: "输出在 <code style=\"background-color: rgba(212, 222, 231, 0.098); color: rgb(171, 178, 191);\">dist/</code> 目录。"
+            - heading "预览生产构建" [level=3] [ref=e136]:
+              - strong [ref=e137]: 预览生产构建
+            - generic [ref=e138]: bun preview
+            - heading "配置" [level=2] [ref=e139]:
+              - text: 配
+              - strong [ref=e140]: 置
+            - paragraph [ref=e141]: 编辑
+            - paragraph [ref=e142]: "<code style=\"background-color: rgba(212, 222, 231, 0.098); color: rgb(171, 178, 191);\">src/consts.ts</code>："
+            - generic [ref=e143]: "export const SITE_TITLE = 'Sify Blog'; export const SITE_DESCRIPTION = '一个基于 Astro 的现代化博客主题'; export const SITE_AUTHOR = 'santisify'; export const SITE_URL = 'https://example.com'; export const SITE_AVATAR = '/favicon.svg'; export const SITE_COVER = '/images/cover.jpg'; export const PAGE_SIZE = 10; export const NAV_ITEMS = [ { label: '首页', href: '/' }, { label: '周刊', href: '/weekly' }, { label: '文章', href: '/archives' }, { label: '友链', href: '/friends' }, { label: '关于', href: '/about' }, ]; export const SOCIAL_LINKS = [ { name: 'GitHub', href: 'https://github.com/yourname', icon: 'github' }, { name: 'RSS', href: '/rss.xml', icon: 'rss' }, ];"
+            - heading "自定义主题色" [level=3] [ref=e144]:
+              - strong [ref=e145]: 自定义主题色
+            - paragraph [ref=e146]: "编辑 <code style=\"background-color: rgba(212, 222, 231, 0.098); color: rgb(171, 178, 191);\">src/styles/global.css</code>："
+            - generic [ref=e147]: "@theme { --color-primary: #e9536a; --color-bg-light: #f5f5f5; --color-bg-dark: #1a1a2e; --color-card-light: #ffffff; --color-card-dark: #1e2a45; }"
+            - heading "自定义字体" [level=3] [ref=e148]:
+              - strong [ref=e149]: 自定义字体
+            - generic [ref=e150]: "--font-family-sans: 'Inter', 'Noto Sans SC', sans-serif; --font-family-mono: 'JetBrains Mono', 'Fira Code', monospace;"
+            - heading "编写文章" [level=2] [ref=e151]:
+              - strong [ref=e152]: 编写文章
+            - paragraph [ref=e153]: "在 <code style=\"background-color: rgba(212, 222, 231, 0.098); color: rgb(171, 178, 191);\">src/content/blog/</code> 下创建 <code style=\"background-color: rgba(212, 222, 231, 0.098); color: rgb(171, 178, 191);\">.md</code> 或 <code style=\"background-color: rgba(212, 222, 231, 0.098); color: rgb(171, 178, 191);\">.mdx</code> 文件。"
+            - heading "Frontmatter" [level=3] [ref=e154]:
+              - strong [ref=e155]: Frontmatter
+            - generic [ref=e156]: "--- title: 文章标题 description: 文章描述 date: 2024-06-01 updated: 2024-06-15 # 可选，更新日期 tags: [标签1, 标签2] category: 分类 cover: ./images/cover.webp # 远程 URL 或本地相对路径 pinned: false # 是否置顶 draft: false # 草稿不入 RSS ---"
+            - heading "目录结构" [level=3] [ref=e157]:
+              - strong [ref=e158]: 目录结构
+            - paragraph [ref=e159]: 支持两种方式：
+            - generic [ref=e160]: "src/content/blog/ ├── my-post.md # 单文件（slug: my-post） └── another-post/ ├── index.md # 目录形式（slug: another-post） └── cover.webp # 本地图片"
+            - paragraph [ref=e161]
+            - heading "周刊" [level=3] [ref=e162]:
+              - strong [ref=e163]: 周刊
+            - paragraph [ref=e164]: "在 <code style=\"background-color: rgba(212, 222, 231, 0.098); color: rgb(171, 178, 191);\">src/content/weekly/</code> 下创建文章，额外需要 <code style=\"background-color: rgba(212, 222, 231, 0.098); color: rgb(171, 178, 191);\">issue</code> 字段："
+            - generic [ref=e165]: "--- title: 周刊 #1 date: 2024-06-02 tags: [前端] issue: 1 cover: https://example.com/cover.jpg ---"
+            - heading "MDX 与组件" [level=2] [ref=e166]:
+              - strong [ref=e167]: MDX 与组件
+            - paragraph [ref=e168]: 在 MDX 文件中可以 import 并使用自定义 Astro 组件：
+            - generic [ref=e169]: "--- title: MDX 示例 date: 2024-06-01 --- import LinkCard from '../../../components/LinkCard.astro'; <LinkCard url=\"https://astro.build\" title=\"Astro 官方文档\" description=\"适合内容型网站的全能 web 框架\" />"
+            - paragraph [ref=e170]
+            - paragraph [ref=e171]: 内置组件：
+            - list [ref=e172]:
+              - listitem [ref=e173]: "<code style=\"background-color: rgba(212, 222, 231, 0.098); color: rgb(171, 178, 191);\">LinkCard</code> — 外链卡片（<code style=\"background-color: rgba(212, 222, 231, 0.098); color: rgb(171, 178, 191);\">src/components/LinkCard.astro</code>）"
+            - paragraph [ref=e174]: 创建新组件：
+            - list [ref=e175]:
+              - listitem [ref=e176]: "在 <code style=\"background-color: rgba(212, 222, 231, 0.098); color: rgb(171, 178, 191);\">src/components/</code> 下创建 <code style=\"background-color: rgba(212, 222, 231, 0.098); color: rgb(171, 178, 191);\">.astro</code> 文件"
+              - listitem [ref=e177]: 在 MDX 文件中 import 使用
+            - heading "数学公式" [level=2] [ref=e178]:
+              - strong [ref=e179]: 数学公式
+            - paragraph [ref=e180]: "KaTeX 已预配置。在 Markdown 中直接使用 <code style=\"background-color: rgba(212, 222, 231, 0.098); color: rgb(171, 178, 191);\">$...$</code> 或 <code style=\"background-color: rgba(212, 222, 231, 0.098); color: rgb(171, 178, 191);\">$$...$$</code>："
+            - generic [ref=e181]: "行内公式：$E = mc^2$ 块级公式： $$ \\int_{-\\infty}^{\\infty} e^{-x^2} dx = \\sqrt{\\pi} $$"
+            - paragraph [ref=e182]
+            - heading "评论系统" [level=2] [ref=e183]:
+              - strong [ref=e184]: 评论系统
+            - paragraph [ref=e185]: 配置 Waline 评论服务器：
+            - paragraph [ref=e186]: "编辑 <code style=\"background-color: rgba(212, 222, 231, 0.098); color: rgb(171, 178, 191);\">src/components/waline/Comment.astro</code>，修改 <code style=\"background-color: rgba(212, 222, 231, 0.098); color: rgb(171, 178, 191);\">serverURL</code>："
+            - generic [ref=e187]: "walineInit({ el: '#waline', serverURL: 'https://your-waline-server.com', lang: 'zh-CN', // ... });"
+            - heading "友链" [level=2] [ref=e188]:
+              - strong [ref=e189]: 友链
+            - paragraph [ref=e190]: "编辑 <code style=\"background-color: rgba(212, 222, 231, 0.098); color: rgb(171, 178, 191);\">public/links.json</code> 添加好友链接："
+            - paragraph [ref=e191]: "<code style=\"background-color: transparent; color: rgb(171, 178, 191);\"> </code>"
+            - generic [ref=e192]: "{ \"friends\": [ { \"id_name\": \"cf-links\", \"desc\": \"好友链接\", \"link_list\": [ { \"name\": \"Friend's Blog\", \"link\": \"https://friend.example.com\", \"avatar\": \"https://friend.example.com/avatar.jpg\", \"intro\": \"个人简介\" } ] } ] }"
+            - heading "License" [level=2] [ref=e193]:
+              - strong [ref=e194]: License
+            - paragraph [ref=e195]: MIT
+        - complementary [ref=e196]:
+          - generic [ref=e197]:
+            - link "Get started" [ref=e198] [cursor=pointer]:
+              - /url: https://github.com/santisify/astro-theme-sify
+              - generic [ref=e199]: Get started
+              - img [ref=e200]
+            - link "Live demo" [ref=e202] [cursor=pointer]:
+              - /url: https://astro-theme-sify-demo.vercel.app/
+              - generic [ref=e203]: Live demo
+              - img [ref=e204]
+          - separator [ref=e206]
+          - generic [ref=e207]:
+            - generic [ref=e208]:
+              - generic [ref=e209]: Cost
+              - paragraph [ref=e210]: Free
+            - separator [ref=e211]
+            - generic [ref=e212]:
+              - generic [ref=e213]: Created by
+              - link "santisify" [ref=e214] [cursor=pointer]:
+                - /url: /themes/author/3153
+                - generic [ref=e216]: santisify
+      - generic [ref=e219]:
+        - generic [ref=e220]:
+          - heading "Other themes to consider" [level=3] [ref=e222]
+          - link "View more themes" [ref=e223] [cursor=pointer]:
+            - /url: /themes/
+            - generic [ref=e224]: View more themes
+        - generic [ref=e225]:
+          - article "Lexington Themes Full Access" [ref=e226]:
+            - link "Lexington Themes Full Access Updated for Astro v6! — Lifetime access to 89 Astro V6 & Tailwind CSS themes with Sanity CMS variants. Unlimited projects for just $99. Lexington Themes Paid" [ref=e227] [cursor=pointer]:
+              - /url: /themes/details/lexington-themes-bundle/
+              - generic [ref=e228]:
+                - generic [ref=e229]:
+                  - heading "Lexington Themes Full Access" [level=3] [ref=e230]
+                  - paragraph [ref=e231]: Updated for Astro v6! — Lifetime access to 89 Astro V6 & Tailwind CSS themes with Sanity CMS variants. Unlimited projects for just $99.
+                - generic [ref=e232]:
+                  - generic [ref=e234]: Lexington Themes
+                  - paragraph [ref=e235]: Paid
+          - article "Astro Themes All-Access Pass" [ref=e236]:
+            - link "Astro Themes All-Access Pass Get 40+ production-ready premium Astro themes bundle. All themes updated for Astro v6 🚀 Themefisher Paid" [ref=e237] [cursor=pointer]:
+              - /url: /themes/details/themefisher-astro-bundle/
+              - generic [ref=e238]:
+                - generic [ref=e239]:
+                  - heading "Astro Themes All-Access Pass" [level=3] [ref=e240]
+                  - paragraph [ref=e241]: Get 40+ production-ready premium Astro themes bundle. All themes updated for Astro v6 🚀
+                - generic [ref=e242]:
+                  - generic [ref=e244]: Themefisher
+                  - paragraph [ref=e245]: Paid
+          - article "Cosmic Themes All Access" [ref=e246]:
+            - link "Cosmic Themes All Access Astro V6 Updated! Exclusive 40% Savings! - All current and future production-ready templates. Powerful i18n capabilities, CMS integration, animations, SEO, and more. Cosmic Themes Paid" [ref=e247] [cursor=pointer]:
+              - /url: /themes/details/cosmic-themes-all-access/
+              - generic [ref=e248]:
+                - generic [ref=e249]:
+                  - heading "Cosmic Themes All Access" [level=3] [ref=e250]
+                  - paragraph [ref=e251]: Astro V6 Updated! Exclusive 40% Savings! - All current and future production-ready templates. Powerful i18n capabilities, CMS integration, animations, SEO, and more.
+                - generic [ref=e252]:
+                  - generic [ref=e254]: Cosmic Themes
+                  - paragraph [ref=e255]: Paid
+          - article "Andromeda" [ref=e256]:
+            - link "Andromeda A multipurpose SaaS landing page theme designed to showcase SaaS products and services. Comes with 16+ pages and a multi-author system. Themefisher Paid" [ref=e257] [cursor=pointer]:
+              - /url: /themes/details/andromeda/
+              - generic [ref=e258]:
+                - generic [ref=e259]:
+                  - heading "Andromeda" [level=3] [ref=e260]
+                  - paragraph [ref=e261]: A multipurpose SaaS landing page theme designed to showcase SaaS products and services. Comes with 16+ pages and a multi-author system.
+                - generic [ref=e262]:
+                  - generic [ref=e264]: Themefisher
+                  - paragraph [ref=e265]: Paid
+          - article "Aubergine" [ref=e266]:
+            - link "Aubergine An Astro and Tailwind CSS agency theme. Lexington Themes Paid" [ref=e267] [cursor=pointer]:
+              - /url: /themes/details/aubergine/
+              - generic [ref=e268]:
+                - generic [ref=e269]:
+                  - heading "Aubergine" [level=3] [ref=e270]
+                  - paragraph [ref=e271]: An Astro and Tailwind CSS agency theme.
+                - generic [ref=e272]:
+                  - generic [ref=e274]: Lexington Themes
+                  - paragraph [ref=e275]: Paid
+          - article "Author" [ref=e276]:
+            - link "Author A dark-mode blog theme for thoughtful publishing. Lexington Themes Paid" [ref=e277] [cursor=pointer]:
+              - /url: /themes/details/author/
+              - generic [ref=e278]:
+                - generic [ref=e279]:
+                  - heading "Author" [level=3] [ref=e280]
+                  - paragraph [ref=e281]: A dark-mode blog theme for thoughtful publishing.
+                - generic [ref=e282]:
+                  - generic [ref=e284]: Lexington Themes
+                  - paragraph [ref=e285]: Paid
+  - contentinfo [ref=e286]:
+    - generic [ref=e287]:
+      - navigation "Secondary" [ref=e288]:
+        - generic [ref=e289]:
+          - paragraph [ref=e290]: Let's keep in touch
+          - paragraph [ref=e291]: Enter your email to stay up to date with the latest updates from Astro.
+          - generic [ref=e292]:
+            - generic [ref=e293]: Email
+            - textbox "Email" [ref=e294]:
+              - /placeholder: your@email.com
+            - button "Subscribe to our newsletter" [ref=e295]
+        - generic [ref=e296]:
+          - generic [ref=e297]:
+            - heading "Resources" [level=2] [ref=e298]
+            - list "Resources" [ref=e299]:
+              - listitem [ref=e300]:
+                - link "Docs" [ref=e301] [cursor=pointer]:
+                  - /url: https://docs.astro.build/en/getting-started/
+              - listitem [ref=e302]:
+                - link "Themes" [ref=e303] [cursor=pointer]:
+                  - /url: /themes/
+              - listitem [ref=e304]:
+                - link "Integrations" [ref=e305] [cursor=pointer]:
+                  - /url: /integrations/
+              - listitem [ref=e306]:
+                - link "Site showcase" [ref=e307] [cursor=pointer]:
+                  - /url: /showcase/
+              - listitem [ref=e308]:
+                - link "Starter templates" [ref=e309] [cursor=pointer]:
+                  - /url: https://astro.new/
+          - generic [ref=e310]:
+            - heading "About" [level=2] [ref=e311]
+            - list "About" [ref=e312]:
+              - listitem [ref=e313]:
+                - link "Blog" [ref=e314] [cursor=pointer]:
+                  - /url: /blog/
+              - listitem [ref=e315]:
+                - link "Case studies" [ref=e316] [cursor=pointer]:
+                  - /url: /case-studies/
+              - listitem [ref=e317]:
+                - link "Partner with us" [ref=e318] [cursor=pointer]:
+                  - /url: /partnerships/
+              - listitem [ref=e319]:
+                - link "Press" [ref=e320] [cursor=pointer]:
+                  - /url: /press/
+              - listitem [ref=e321]:
+                - link "Agencies" [ref=e322] [cursor=pointer]:
+                  - /url: /agencies/
+          - generic [ref=e323]:
+            - heading "Community" [level=2] [ref=e324]
+            - list "Community" [ref=e325]:
+              - listitem [ref=e326]:
+                - link "Contributing" [ref=e327] [cursor=pointer]:
+                  - /url: https://github.com/withastro/astro/blob/main/CONTRIBUTING.md
+              - listitem [ref=e328]:
+                - link "Sponsors" [ref=e329] [cursor=pointer]:
+                  - /url: https://opencollective.com/astrodotbuild
+              - listitem [ref=e330]:
+                - link "Wallpapers" [ref=e331] [cursor=pointer]:
+                  - /url: /wallpapers/
+              - listitem [ref=e332]:
+                - link "Swag Shop" [ref=e333] [cursor=pointer]:
+                  - /url: https://shop.astro.build
+          - generic [ref=e334]:
+            - heading "Legal" [level=2] [ref=e335]
+            - list "Legal" [ref=e336]:
+              - listitem [ref=e337]:
+                - link "Telemetry" [ref=e338] [cursor=pointer]:
+                  - /url: /telemetry/
+              - listitem [ref=e339]:
+                - link "Privacy Policy" [ref=e340] [cursor=pointer]:
+                  - /url: /privacy/
+              - listitem [ref=e341]:
+                - link "Terms of Service" [ref=e342] [cursor=pointer]:
+                  - /url: /terms/
+      - separator [ref=e343]
+      - navigation "Legal" [ref=e344]:
+        - generic [ref=e345]:
+          - img [ref=e346]
+          - link "MIT License © 2026" [ref=e348] [cursor=pointer]:
+            - /url: https://github.com/withastro/astro/blob/main/LICENSE
+          - link "Astro Contributors" [ref=e349] [cursor=pointer]:
+            - /url: https://github.com/withastro/astro/graphs/contributors
+        - generic [ref=e350]:
+          - link "Follow Astro on Bluesky" [ref=e351] [cursor=pointer]:
+            - /url: https://bsky.app/profile/astro.build
+            - generic [ref=e352]: Follow Astro on Bluesky
+            - img [ref=e353]
+          - link "Join the Astro community on Discord" [ref=e355] [cursor=pointer]:
+            - /url: /chat
+            - generic [ref=e356]: Join the Astro community on Discord
+            - img [ref=e357]
+          - link "Go to Astro's GitHub repo" [ref=e359] [cursor=pointer]:
+            - /url: https://github.com/withastro/astro
+            - generic [ref=e360]: Go to Astro's GitHub repo
+            - img [ref=e361]
+          - link "Follow Astro on LinkedIn" [ref=e363] [cursor=pointer]:
+            - /url: https://www.linkedin.com/company/withastro
+            - generic [ref=e364]: Follow Astro on LinkedIn
+            - img [ref=e365]
+          - link "Follow Astro on Mastodon" [ref=e367] [cursor=pointer]:
+            - /url: https://m.webtoo.ls/@astro
+            - generic [ref=e368]: Follow Astro on Mastodon
+            - img [ref=e369]
+          - link "Join the official Astro community on Reddit" [ref=e371] [cursor=pointer]:
+            - /url: https://www.reddit.com/r/withastro/
+            - generic [ref=e372]: Join the official Astro community on Reddit
+            - img [ref=e373]
+          - link "Follow Astro on x.com (formerly Twitter)" [ref=e375] [cursor=pointer]:
+            - /url: https://x.com/astrodotbuild
+            - generic [ref=e376]: Follow Astro on x.com (formerly Twitter)
+            - img [ref=e377]
+          - link "Follow Astro on YouTube" [ref=e379] [cursor=pointer]:
+            - /url: https://www.youtube.com/@astrodotbuild
+            - generic [ref=e380]: Follow Astro on YouTube
+            - img [ref=e381]

@@ -1,0 +1,34 @@
+{
+  "friends": [
+    {
+      "id_name": "cf-links",
+      "desc": "AI 领域的优秀博客",
+      "link_list": [
+        {
+          "name": "Anthropic Blog",
+          "link": "https://www.anthropic.com/blog",
+          "avatar": "https://www.anthropic.com/favicon.ico",
+          "intro": "Claude 开发公司的官方博客"
+        },
+        {
+          "name": "OpenAI Blog",
+          "link": "https://openai.com/blog",
+          "avatar": "https://openai.com/favicon.ico",
+          "intro": "GPT 系列模型的开发公司"
+        },
+        {
+          "name": "Hugging Face Blog",
+          "link": "https://huggingface.co/blog",
+          "avatar": "https://huggingface.co/favicon.ico",
+          "intro": "开源 AI 模型社区"
+        },
+        {
+          "name": "Papers With Code",
+          "link": "https://paperswithcode.com",
+          "avatar": "https://paperswithcode.com/favicon.ico",
+          "intro": "AI 论文与代码"
+        }
+      ]
+    }
+  ]
+}

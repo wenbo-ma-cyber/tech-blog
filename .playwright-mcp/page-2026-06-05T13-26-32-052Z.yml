@@ -1,0 +1,251 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - generic [ref=e4]:
+      - link "bowen's blog" [ref=e5] [cursor=pointer]:
+        - /url: /
+        - generic [ref=e6]: bowen's blog
+      - navigation "主导航" [ref=e7]:
+        - link "首页" [ref=e8] [cursor=pointer]:
+          - /url: /
+        - link "周刊" [ref=e9] [cursor=pointer]:
+          - /url: /weekly
+        - generic [ref=e11] [cursor=pointer]:
+          - text: 文章
+          - img [ref=e12]
+        - link "友链" [ref=e14] [cursor=pointer]:
+          - /url: /friends
+        - link "关于" [ref=e15] [cursor=pointer]:
+          - /url: /about
+      - generic [ref=e16]:
+        - button "搜索" [ref=e17]:
+          - img [ref=e18]
+        - button "切换主题" [ref=e20]:
+          - img [ref=e21]
+  - main [ref=e23]:
+    - generic [ref=e25]:
+      - complementary [ref=e26]:
+        - complementary [ref=e28]:
+          - generic [ref=e29]:
+            - img "bowen" [ref=e30]
+            - heading "bowen" [level=2] [ref=e31]
+            - paragraph [ref=e32]: AI in automation
+            - link "RSS" [ref=e34] [cursor=pointer]:
+              - /url: /rss.xml
+              - img [ref=e35]
+            - generic [ref=e37]:
+              - generic [ref=e38]:
+                - generic [ref=e39]: "5"
+                - generic [ref=e40]: 文章
+              - generic [ref=e41]:
+                - generic [ref=e42]: 2k
+                - generic [ref=e43]: 字数
+          - generic [ref=e44]:
+            - heading "分类" [level=2] [ref=e45]
+            - generic [ref=e46]:
+              - link "公告 (1)" [ref=e47] [cursor=pointer]:
+                - /url: /categories/公告
+              - link "工具评测 (1)" [ref=e48] [cursor=pointer]:
+                - /url: /categories/工具评测
+              - link "实践分享 (1)" [ref=e49] [cursor=pointer]:
+                - /url: /categories/实践分享
+              - link "学习笔记 (1)" [ref=e50] [cursor=pointer]:
+                - /url: /categories/学习笔记
+              - link "项目实践 (1)" [ref=e51] [cursor=pointer]:
+                - /url: /categories/项目实践
+          - generic [ref=e52]:
+            - heading "标签" [level=2] [ref=e53]
+            - generic [ref=e54]:
+              - link "AI (5)" [ref=e55] [cursor=pointer]:
+                - /url: /tags/AI
+              - link "自动化 (2)" [ref=e56] [cursor=pointer]:
+                - /url: /tags/自动化
+              - link "博客 (1)" [ref=e57] [cursor=pointer]:
+                - /url: /tags/博客
+              - link "工具 (1)" [ref=e58] [cursor=pointer]:
+                - /url: /tags/工具
+              - link "对比 (1)" [ref=e59] [cursor=pointer]:
+                - /url: /tags/对比
+              - link "工作流 (1)" [ref=e60] [cursor=pointer]:
+                - /url: /tags/工作流
+              - link "Prompt (1)" [ref=e61] [cursor=pointer]:
+                - /url: /tags/Prompt
+              - link "技巧 (1)" [ref=e62] [cursor=pointer]:
+                - /url: /tags/技巧
+              - link "项目 (1)" [ref=e63] [cursor=pointer]:
+                - /url: /tags/项目
+              - link "Python (1)" [ref=e64] [cursor=pointer]:
+                - /url: /tags/Python
+          - generic [ref=e65]:
+            - heading "随机推荐" [level=2] [ref=e66]
+            - generic [ref=e67]:
+              - link "2026 年 AI 工具全景对比" [ref=e68] [cursor=pointer]:
+                - /url: /post/ai-tools-2026
+              - link "用 AI 自动化你的日常工作流" [ref=e69] [cursor=pointer]:
+                - /url: /post/ai-automation-workflow
+              - link "欢迎来到 Bowen's Blog" [ref=e70] [cursor=pointer]:
+                - /url: /post/welcome
+              - link "我的 AI 项目实践：智能笔记助手" [ref=e71] [cursor=pointer]:
+                - /url: /post/ai-project-showcase
+              - link "Prompt Engineering 实战技巧" [ref=e72] [cursor=pointer]:
+                - /url: /post/prompt-engineering-tips
+      - generic [ref=e73]:
+        - generic [ref=e74]:
+          - img [ref=e76]
+          - generic [ref=e78]:
+            - img "bowen" [ref=e80]
+            - heading "bowen's blog" [level=1] [ref=e81]
+            - paragraph [ref=e82]: AI in automation
+            - link "RSS" [ref=e84] [cursor=pointer]:
+              - /url: /rss.xml
+              - img [ref=e85]
+            - generic [ref=e87]:
+              - link "5 文章" [ref=e88] [cursor=pointer]:
+                - /url: /archives
+                - generic [ref=e89]: "5"
+                - generic [ref=e90]: 文章
+              - link "5 分类" [ref=e92] [cursor=pointer]:
+                - /url: /categories
+                - generic [ref=e93]: "5"
+                - generic [ref=e94]: 分类
+              - link "10 标签" [ref=e96] [cursor=pointer]:
+                - /url: /tags
+                - generic [ref=e97]: "10"
+                - generic [ref=e98]: 标签
+        - generic [ref=e99]:
+          - heading "置顶文章" [level=2] [ref=e100]: 置顶文章
+          - article [ref=e103]:
+            - link "欢迎来到 Bowen's Blog 公告 置顶 2026-06-05 250 字 1 min read 欢迎来到 Bowen's Blog 一个专注于 AI 与自动化的技术博客，分享 AI 学习经验、项目实践和工具推荐。 more..." [ref=e104] [cursor=pointer]:
+              - /url: /post/welcome
+              - img "欢迎来到 Bowen's Blog" [ref=e106]
+              - generic [ref=e107]:
+                - generic [ref=e108]:
+                  - generic [ref=e109]: 公告
+                  - generic [ref=e110]:
+                    - img [ref=e111]
+                    - text: 置顶
+                - generic [ref=e113]:
+                  - time [ref=e114]: 2026-06-05
+                  - generic [ref=e115]: 250 字
+                  - generic [ref=e116]: 1 min read
+                - heading "欢迎来到 Bowen's Blog" [level=2] [ref=e117]
+                - paragraph [ref=e118]: 一个专注于 AI 与自动化的技术博客，分享 AI 学习经验、项目实践和工具推荐。
+                - generic [ref=e119]: more...
+            - generic [ref=e120]:
+              - link "AI" [ref=e121] [cursor=pointer]:
+                - /url: /tags/AI
+              - link "自动化" [ref=e122] [cursor=pointer]:
+                - /url: /tags/自动化
+              - link "博客" [ref=e123] [cursor=pointer]:
+                - /url: /tags/博客
+        - generic [ref=e124]:
+          - heading "文章列表" [level=2] [ref=e125]: 文章列表
+          - generic [ref=e127]:
+            - article [ref=e128]:
+              - link "2026 年 AI 工具全景对比 工具评测 2026-06-04 405 字 1 min read 2026 年 AI 工具全景对比 从代码助手到内容创作，全面对比 2026 年最值得关注的 AI 工具。 more..." [ref=e129] [cursor=pointer]:
+                - /url: /post/ai-tools-2026
+                - img "2026 年 AI 工具全景对比" [ref=e131]
+                - generic [ref=e132]:
+                  - generic [ref=e134]: 工具评测
+                  - generic [ref=e135]:
+                    - time [ref=e136]: 2026-06-04
+                    - generic [ref=e137]: 405 字
+                    - generic [ref=e138]: 1 min read
+                  - heading "2026 年 AI 工具全景对比" [level=2] [ref=e139]
+                  - paragraph [ref=e140]: 从代码助手到内容创作，全面对比 2026 年最值得关注的 AI 工具。
+                  - generic [ref=e141]: more...
+              - generic [ref=e142]:
+                - link "AI" [ref=e143] [cursor=pointer]:
+                  - /url: /tags/AI
+                - link "工具" [ref=e144] [cursor=pointer]:
+                  - /url: /tags/工具
+                - link "对比" [ref=e145] [cursor=pointer]:
+                  - /url: /tags/对比
+            - article [ref=e146]:
+              - link "用 AI 自动化你的日常工作流 实践分享 2026-06-03 414 字 1 min read 用 AI 自动化你的日常工作流 介绍如何利用 AI 工具打造自动化工作流，提升开发和学习效率。 more..." [ref=e147] [cursor=pointer]:
+                - /url: /post/ai-automation-workflow
+                - img "用 AI 自动化你的日常工作流" [ref=e149]
+                - generic [ref=e150]:
+                  - generic [ref=e152]: 实践分享
+                  - generic [ref=e153]:
+                    - time [ref=e154]: 2026-06-03
+                    - generic [ref=e155]: 414 字
+                    - generic [ref=e156]: 1 min read
+                  - heading "用 AI 自动化你的日常工作流" [level=2] [ref=e157]
+                  - paragraph [ref=e158]: 介绍如何利用 AI 工具打造自动化工作流，提升开发和学习效率。
+                  - generic [ref=e159]: more...
+              - generic [ref=e160]:
+                - link "AI" [ref=e161] [cursor=pointer]:
+                  - /url: /tags/AI
+                - link "自动化" [ref=e162] [cursor=pointer]:
+                  - /url: /tags/自动化
+                - link "工作流" [ref=e163] [cursor=pointer]:
+                  - /url: /tags/工作流
+            - article [ref=e164]:
+              - link "Prompt Engineering 实战技巧 学习笔记 2026-06-02 505 字 1 min read Prompt Engineering 实战技巧 总结在实际项目中使用 Prompt Engineering 的经验和技巧。 more..." [ref=e165] [cursor=pointer]:
+                - /url: /post/prompt-engineering-tips
+                - img "Prompt Engineering 实战技巧" [ref=e167]
+                - generic [ref=e168]:
+                  - generic [ref=e170]: 学习笔记
+                  - generic [ref=e171]:
+                    - time [ref=e172]: 2026-06-02
+                    - generic [ref=e173]: 505 字
+                    - generic [ref=e174]: 1 min read
+                  - heading "Prompt Engineering 实战技巧" [level=2] [ref=e175]
+                  - paragraph [ref=e176]: 总结在实际项目中使用 Prompt Engineering 的经验和技巧。
+                  - generic [ref=e177]: more...
+              - generic [ref=e178]:
+                - link "AI" [ref=e179] [cursor=pointer]:
+                  - /url: /tags/AI
+                - link "Prompt" [ref=e180] [cursor=pointer]:
+                  - /url: /tags/Prompt
+                - link "技巧" [ref=e181] [cursor=pointer]:
+                  - /url: /tags/技巧
+            - article [ref=e182]:
+              - link "我的 AI 项目实践：智能笔记助手 项目实践 2026-06-01 456 字 1 min read 我的 AI 项目实践：智能笔记助手 分享如何用 AI 构建一个智能笔记助手，实现自动分类、标签生成和内容摘要。 more..." [ref=e183] [cursor=pointer]:
+                - /url: /post/ai-project-showcase
+                - img "我的 AI 项目实践：智能笔记助手" [ref=e185]
+                - generic [ref=e186]:
+                  - generic [ref=e188]: 项目实践
+                  - generic [ref=e189]:
+                    - time [ref=e190]: 2026-06-01
+                    - generic [ref=e191]: 456 字
+                    - generic [ref=e192]: 1 min read
+                  - heading "我的 AI 项目实践：智能笔记助手" [level=2] [ref=e193]
+                  - paragraph [ref=e194]: 分享如何用 AI 构建一个智能笔记助手，实现自动分类、标签生成和内容摘要。
+                  - generic [ref=e195]: more...
+              - generic [ref=e196]:
+                - link "AI" [ref=e197] [cursor=pointer]:
+                  - /url: /tags/AI
+                - link "项目" [ref=e198] [cursor=pointer]:
+                  - /url: /tags/项目
+                - link "Python" [ref=e199] [cursor=pointer]:
+                  - /url: /tags/Python
+  - contentinfo [ref=e200]:
+    - generic [ref=e201]:
+      - generic [ref=e202]:
+        - generic [ref=e203]: 2k 字
+        - generic [ref=e205]: 5 篇
+      - generic [ref=e206]:
+        - generic [ref=e207]:
+          - text: © 2026
+          - link "bowen" [ref=e208] [cursor=pointer]:
+            - /url: https://santisify.top
+        - generic [ref=e209]: "|"
+        - generic [ref=e210]:
+          - text: Powered by
+          - link "Astro" [ref=e211] [cursor=pointer]:
+            - /url: https://astro.build
+          - text: "&"
+          - link "Tailwind" [ref=e212] [cursor=pointer]:
+            - /url: https://tailwindcss.com/
+      - generic [ref=e213]:
+        - link "首页" [ref=e214] [cursor=pointer]:
+          - /url: /
+        - link "周刊" [ref=e215] [cursor=pointer]:
+          - /url: /weekly
+        - link "文章" [ref=e216] [cursor=pointer]:
+          - /url: /archives
+        - link "友链" [ref=e217] [cursor=pointer]:
+          - /url: /friends
+        - link "关于" [ref=e218] [cursor=pointer]:
+          - /url: /about
