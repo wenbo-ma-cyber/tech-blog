@@ -9,7 +9,7 @@
       "type": "string"
     },
     "date": {
-      "default": "2026-06-05T13:26:08.486Z",
+      "default": "2026-06-05T16:15:45.701Z",
       "type": "string",
       "format": "date-time"
     },

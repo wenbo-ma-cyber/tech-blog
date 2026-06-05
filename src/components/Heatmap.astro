@@ -1,0 +1,223 @@
+---
+/**
+ * 热力图组件 - 显示文章发布时间分布
+ * 类似 GitHub contribution heatmap
+ */
+interface Props {
+  posts: Array<{ data: { date: Date } }>;
+}
+
+const { posts } = Astro.props;
+
+// 生成过去 365 天的日期数据
+const today = new Date();
+const oneYearAgo = new Date(today);
+oneYearAgo.setFullYear(oneYearAgo.getFullYear() - 1);
+
+// 统计每天的文章数量
+const postCounts: Record<string, number> = {};
+posts.forEach(post => {
+  const dateStr = post.data.date.toISOString().split('T')[0];
+  postCounts[dateStr] = (postCounts[dateStr] || 0) + 1;
+});
+
+// 生成日期数组
+const dates: Array<{ date: string; count: number; day: number; week: number }> = [];
+const startDate = new Date(oneYearAgo);
+
+// 调整到周日开始
+while (startDate.getDay() !== 0) {
+  startDate.setDate(startDate.getDate() - 1);
+}
+
+let currentDate = new Date(startDate);
+let week = 0;
+
+while (currentDate <= today) {
+  const dateStr = currentDate.toISOString().split('T')[0];
+  dates.push({
+    date: dateStr,
+    count: postCounts[dateStr] || 0,
+    day: currentDate.getDay(),
+    week,
+  });
+
+  currentDate.setDate(currentDate.getDate() + 1);
+  if (currentDate.getDay() === 0) week++;
+}
+
+// 找出最大值用于颜色映射
+const maxCount = Math.max(...dates.map(d => d.count), 1);
+
+// 计算总文章数
+const totalPosts = posts.length;
+
+// 月份标签
+const months = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+---
+
+<div class="heatmap-container">
+  <div class="heatmap-header">
+    <span class="heatmap-title">文章发布热力图</span>
+    <span class="heatmap-total">{totalPosts} 篇文章</span>
+  </div>
+
+  <div class="heatmap-wrapper">
+    <div class="heatmap-months">
+      {months.map((month, i) => (
+        <span class="heatmap-month">{month}</span>
+      ))}
+    </div>
+
+    <div class="heatmap-grid">
+      <div class="heatmap-days">
+        <span></span>
+        <span>Mon</span>
+        <span></span>
+        <span>Wed</span>
+        <span></span>
+        <span>Fri</span>
+        <span></span>
+      </div>
+
+      <div class="heatmap-cells">
+        {dates.map((d) => {
+          const intensity = d.count > 0 ? Math.max(1, Math.ceil((d.count / maxCount) * 4)) : 0;
+          return (
+            <div
+              class={`heatmap-cell level-${intensity}`}
+              title={`${d.date}: ${d.count} 篇文章`}
+              data-date={d.date}
+              data-count={d.count}
+            />
+          );
+        })}
+      </div>
+    </div>
+  </div>
+
+  <div class="heatmap-legend">
+    <span>Less</span>
+    <div class="heatmap-cell level-0"></div>
+    <div class="heatmap-cell level-1"></div>
+    <div class="heatmap-cell level-2"></div>
+    <div class="heatmap-cell level-3"></div>
+    <div class="heatmap-cell level-4"></div>
+    <span>More</span>
+  </div>
+</div>
+
+<style>
+  .heatmap-container {
+    background: var(--color-card);
+    border-radius: 12px;
+    padding: 24px;
+    margin-top: 32px;
+  }
+
+  .heatmap-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 16px;
+  }
+
+  .heatmap-title {
+    font-size: 18px;
+    font-weight: 600;
+    color: var(--color-text);
+  }
+
+  .heatmap-total {
+    font-size: 14px;
+    color: var(--color-text-secondary);
+  }
+
+  .heatmap-wrapper {
+    overflow-x: auto;
+    padding-bottom: 8px;
+  }
+
+  .heatmap-months {
+    display: flex;
+    gap: 0;
+    margin-left: 40px;
+    margin-bottom: 8px;
+  }
+
+  .heatmap-month {
+    font-size: 12px;
+    color: var(--color-text-secondary);
+    min-width: 30px;
+  }
+
+  .heatmap-grid {
+    display: flex;
+    gap: 4px;
+  }
+
+  .heatmap-days {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    font-size: 10px;
+    color: var(--color-text-secondary);
+  }
+
+  .heatmap-days span {
+    height: 12px;
+    display: flex;
+    align-items: center;
+  }
+
+  .heatmap-cells {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2px;
+    max-width: calc(100% - 40px);
+  }
+
+  .heatmap-cell {
+    width: 12px;
+    height: 12px;
+    border-radius: 2px;
+    cursor: pointer;
+    transition: transform 0.1s;
+  }
+
+  .heatmap-cell:hover {
+    transform: scale(1.3);
+    outline: 2px solid var(--color-primary);
+  }
+
+  .level-0 { background: #ebedf0; }
+  .level-1 { background: #9be9a8; }
+  .level-2 { background: #40c463; }
+  .level-3 { background: #30a14e; }
+  .level-4 { background: #216e39; }
+
+  .dark .level-0 { background: #2d333b; }
+  .dark .level-1 { background: #0e4429; }
+  .dark .level-2 { background: #006d32; }
+  .dark .level-3 { background: #26a641; }
+  .dark .level-4 { background: #39d353; }
+
+  .heatmap-legend {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    justify-content: flex-end;
+    margin-top: 12px;
+    font-size: 12px;
+    color: var(--color-text-secondary);
+  }
+
+  .heatmap-legend .heatmap-cell {
+    cursor: default;
+  }
+
+  .heatmap-legend .heatmap-cell:hover {
+    transform: none;
+    outline: none;
+  }
+</style>

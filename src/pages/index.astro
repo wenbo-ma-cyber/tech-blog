@@ -4,6 +4,7 @@ import BlogLayout from '../layouts/BlogLayout.astro';
 import Hero from '../components/Hero.astro';
 import PostList from '../components/PostList.astro';
 import Pagination from '../components/Pagination.astro';
+import Heatmap from '../components/Heatmap.astro';
 import { PAGE_SIZE } from '../consts';
 import { resolveCover } from './_imageStore';
 
@@ -27,4 +28,5 @@ const postData = paginatedPosts.map((p) => ({
   <Hero />
   <PostList posts={postData} showPinned />
   <Pagination currentPage={1} totalPages={totalPages} baseUrl="/" />
+  <Heatmap posts={allPosts} />
 </BlogLayout>

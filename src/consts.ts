@@ -16,6 +16,7 @@ export const NAV_ITEMS = [
 ];
 
 export const SOCIAL_LINKS = [
+  { name: 'GitHub', href: 'https://github.com/wenbo-ma-cyber', icon: 'github' },
   { name: 'RSS', href: '/rss.xml', icon: 'rss' },
 ];
 
